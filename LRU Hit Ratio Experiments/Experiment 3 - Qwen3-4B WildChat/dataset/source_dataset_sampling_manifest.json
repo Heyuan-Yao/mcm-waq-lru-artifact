@@ -1,0 +1,151 @@
+{
+  "created_at_unix": 1786611381,
+  "dataset": "allenai/WildChat-4.8M",
+  "dataset_variant": "public non-toxic WildChat-4.8M",
+  "selection": "uniform reservoir sample of eligible unique conversations within a deterministic random sample of official Parquet shards",
+  "seed": 42,
+  "sampling_frame": {
+    "available_train_shards": 86,
+    "sampled_train_shards": 8,
+    "processed_shards": [
+      {
+        "filename": "0003.parquet",
+        "url": "https://huggingface.co/datasets/allenai/WildChat-4.8M/resolve/refs%2Fconvert%2Fparquet/default/train/0003.parquet",
+        "size_bytes": 111331332,
+        "rows": 37208,
+        "eligible_unique_rows": 6819
+      },
+      {
+        "filename": "0013.parquet",
+        "url": "https://huggingface.co/datasets/allenai/WildChat-4.8M/resolve/refs%2Fconvert%2Fparquet/default/train/0013.parquet",
+        "size_bytes": 129110204,
+        "rows": 37208,
+        "eligible_unique_rows": 6731
+      },
+      {
+        "filename": "0014.parquet",
+        "url": "https://huggingface.co/datasets/allenai/WildChat-4.8M/resolve/refs%2Fconvert%2Fparquet/default/train/0014.parquet",
+        "size_bytes": 168003355,
+        "rows": 37208,
+        "eligible_unique_rows": 7205
+      },
+      {
+        "filename": "0017.parquet",
+        "url": "https://huggingface.co/datasets/allenai/WildChat-4.8M/resolve/refs%2Fconvert%2Fparquet/default/train/0017.parquet",
+        "size_bytes": 156064968,
+        "rows": 37208,
+        "eligible_unique_rows": 5803
+      },
+      {
+        "filename": "0028.parquet",
+        "url": "https://huggingface.co/datasets/allenai/WildChat-4.8M/resolve/refs%2Fconvert%2Fparquet/default/train/0028.parquet",
+        "size_bytes": 183605707,
+        "rows": 37208,
+        "eligible_unique_rows": 3420
+      },
+      {
+        "filename": "0031.parquet",
+        "url": "https://huggingface.co/datasets/allenai/WildChat-4.8M/resolve/refs%2Fconvert%2Fparquet/default/train/0031.parquet",
+        "size_bytes": 140234157,
+        "rows": 37208,
+        "eligible_unique_rows": 1389
+      },
+      {
+        "filename": "0035.parquet",
+        "url": "https://huggingface.co/datasets/allenai/WildChat-4.8M/resolve/refs%2Fconvert%2Fparquet/default/train/0035.parquet",
+        "size_bytes": 144345325,
+        "rows": 37208,
+        "eligible_unique_rows": 1775
+      },
+      {
+        "filename": "0081.parquet",
+        "url": "https://huggingface.co/datasets/allenai/WildChat-4.8M/resolve/refs%2Fconvert%2Fparquet/default/train/0081.parquet",
+        "size_bytes": 234968053,
+        "rows": 37207,
+        "eligible_unique_rows": 685
+      }
+    ],
+    "scanned_rows": 297663,
+    "eligible_unique_rows": 33827,
+    "duplicate_eligible_rows_skipped": 0,
+    "rejected_rows": {
+      "non_english": 129460,
+      "too_few_turns": 133379,
+      "redacted": 650,
+      "excluded_model": 0,
+      "incomplete_or_empty": 347
+    }
+  },
+  "filters": {
+    "top_level_language": "English",
+    "minimum_complete_user_assistant_turns": 2,
+    "top_level_redacted": false,
+    "any_message_redacted": false,
+    "excluded_source_models": [
+      "o1-mini",
+      "o1-preview"
+    ]
+  },
+  "privacy": "Only message roles/content and experiment-relevant provenance are kept; IP hashes, geography, headers, user agents, moderation payloads, and per-message identifiers are removed.",
+  "split": {
+    "combined_file": "wildchat_english_multiturn_6000_seed42.jsonl",
+    "warmup_file": "warmup_1000.jsonl",
+    "measurement_file": "measurement_5000.jsonl",
+    "warmup_semantics": "first 1000 combined rows",
+    "measurement_semantics": "remaining 5000 combined rows"
+  },
+  "statistics": {
+    "all": {
+      "conversations": 6000,
+      "total_turns": 26797,
+      "mean_turns": 4.466166666666667,
+      "min_turns": 2,
+      "max_turns": 126,
+      "source_model_counts": {
+        "gpt-3.5-turbo-0125": 225,
+        "gpt-3.5-turbo-0301": 960,
+        "gpt-3.5-turbo-0613": 1893,
+        "gpt-4-0314": 197,
+        "gpt-4-1106-preview": 1412,
+        "gpt-4.1-mini-2025-04-14": 121,
+        "gpt-4o-2024-08-06": 952,
+        "gpt-4o-mini-2024-07-18": 240
+      }
+    },
+    "warmup": {
+      "conversations": 1000,
+      "total_turns": 4545,
+      "mean_turns": 4.545,
+      "min_turns": 2,
+      "max_turns": 50,
+      "source_model_counts": {
+        "gpt-3.5-turbo-0125": 43,
+        "gpt-3.5-turbo-0301": 159,
+        "gpt-3.5-turbo-0613": 309,
+        "gpt-4-0314": 25,
+        "gpt-4-1106-preview": 260,
+        "gpt-4.1-mini-2025-04-14": 23,
+        "gpt-4o-2024-08-06": 156,
+        "gpt-4o-mini-2024-07-18": 25
+      }
+    },
+    "measurement": {
+      "conversations": 5000,
+      "total_turns": 22252,
+      "mean_turns": 4.4504,
+      "min_turns": 2,
+      "max_turns": 126,
+      "source_model_counts": {
+        "gpt-3.5-turbo-0125": 182,
+        "gpt-3.5-turbo-0301": 801,
+        "gpt-3.5-turbo-0613": 1584,
+        "gpt-4-0314": 172,
+        "gpt-4-1106-preview": 1152,
+        "gpt-4.1-mini-2025-04-14": 98,
+        "gpt-4o-2024-08-06": 796,
+        "gpt-4o-mini-2024-07-18": 215
+      }
+    }
+  },
+  "elapsed_seconds": 265.30022501945496
+}

@@ -1,0 +1,118 @@
+{
+  "source": "released numeric turn records",
+  "block_size_tokens": 128,
+  "warmup": {
+    "conversations": 1000,
+    "turns": 4467,
+    "turn_count": {
+      "count": 1000,
+      "mean": 4.467,
+      "variance": 17.928911,
+      "min": 2,
+      "max": 50
+    },
+    "physical_prompt_blocks": {
+      "count": 4467,
+      "mean": 17.009850011193194,
+      "variance": 852.4789717034939,
+      "min": 1,
+      "max": 300
+    },
+    "exact_new_prefill_blocks": {
+      "count": 4467,
+      "mean": 4.805910006715917,
+      "variance": 103.64824803577854,
+      "min": 1,
+      "max": 205
+    },
+    "estimator_inputs": {
+      "conversations": 1000,
+      "hat_E_B_mean_lifetime_physical_blocks": 21.405,
+      "hat_E_M_mean_turns": 4.467,
+      "hat_A_R_mean_total_block_exposure": 75.983,
+      "hat_A_H_hash_mean_hashable_reuse_exposure": 54.578,
+      "raw_sums": {
+        "B": 21405,
+        "M": 4467,
+        "A_R": 75983,
+        "A_H_hash": 54578
+      }
+    }
+  },
+  "measurement": {
+    "conversations": 5000,
+    "turns": 21907,
+    "turn_count": {
+      "count": 5000,
+      "mean": 4.3814,
+      "variance": 19.69673404,
+      "min": 2,
+      "max": 91
+    },
+    "physical_prompt_blocks": {
+      "count": 21907,
+      "mean": 17.547678824120144,
+      "variance": 1114.6543547481722,
+      "min": 1,
+      "max": 314
+    },
+    "exact_new_prefill_blocks": {
+      "count": 21907,
+      "mean": 4.917651892089286,
+      "variance": 141.45759090762445,
+      "min": 1,
+      "max": 312
+    },
+    "estimator_inputs": {
+      "conversations": 5000,
+      "hat_E_B_mean_lifetime_physical_blocks": 21.478,
+      "hat_E_M_mean_turns": 4.3814,
+      "hat_A_R_mean_total_block_exposure": 76.8834,
+      "hat_A_H_hash_mean_hashable_reuse_exposure": 55.4054,
+      "raw_sums": {
+        "B": 107390,
+        "M": 21907,
+        "A_R": 384417,
+        "A_H_hash": 277027
+      }
+    }
+  },
+  "combined": {
+    "conversations": 6000,
+    "turns": 26374,
+    "turn_count": {
+      "count": 6000,
+      "mean": 4.395666666666667,
+      "variance": 19.403114555555554,
+      "min": 2,
+      "max": 91
+    },
+    "physical_prompt_blocks": {
+      "count": 26374,
+      "mean": 17.456586031697885,
+      "variance": 1070.290050466607,
+      "min": 1,
+      "max": 314
+    },
+    "exact_new_prefill_blocks": {
+      "count": 26374,
+      "mean": 4.898726018048078,
+      "variance": 135.0555280652994,
+      "min": 1,
+      "max": 312
+    },
+    "estimator_inputs": {
+      "conversations": 6000,
+      "hat_E_B_mean_lifetime_physical_blocks": 21.465833333333332,
+      "hat_E_M_mean_turns": 4.395666666666667,
+      "hat_A_R_mean_total_block_exposure": 76.73333333333333,
+      "hat_A_H_hash_mean_hashable_reuse_exposure": 55.2675,
+      "raw_sums": {
+        "B": 128795,
+        "M": 26374,
+        "A_R": 460400,
+        "A_H_hash": 331605
+      }
+    }
+  }
+}

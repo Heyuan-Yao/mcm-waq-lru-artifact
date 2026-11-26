@@ -1,0 +1,83 @@
+{
+  "group": "C",
+  "scenario": "03_wildchat_legal_math",
+  "capacity_blocks": 4607,
+  "block_size_tokens": 128,
+  "workflows": [
+    {
+      "workflow_id": "w1",
+      "label": "WildChat Legal Business Finance",
+      "source": "wildchat",
+      "category": "legal_business_finance",
+      "measurement_conversations": 2000,
+      "single_turn_fraction": 0.593,
+      "mean_turns": 2.5785,
+      "max_turns": 31,
+      "lambda_fraction": 0.4,
+      "mit_product_seconds": 320.0,
+      "aR": 19.435,
+      "aH_hash": 11.166,
+      "beta_aR_minus_aH": 8.269,
+      "b_final": 6.654,
+      "aH_over_aR": 0.5745304862361719,
+      "optimal_quota_blocks": 3575,
+      "optimal_alpha": 0.7759930540481875
+    },
+    {
+      "workflow_id": "w2",
+      "label": "WildChat Math Science",
+      "source": "wildchat",
+      "category": "math_science",
+      "measurement_conversations": 3000,
+      "single_turn_fraction": 0.5283333333333333,
+      "mean_turns": 2.829,
+      "max_turns": 45,
+      "lambda_fraction": 0.6,
+      "mit_product_seconds": 1280.0,
+      "aR": 21.262333333333334,
+      "aH_hash": 11.606666666666667,
+      "beta_aR_minus_aH": 9.655666666666667,
+      "b_final": 7.793333333333333,
+      "aH_over_aR": 0.5458792543935285,
+      "optimal_quota_blocks": 1032,
+      "optimal_alpha": 0.22400694595181245
+    }
+  ],
+  "optimal_integer_quota_blocks": [
+    3575,
+    1032
+  ],
+  "optimal_alpha_w1": 0.7759930540481875,
+  "estimated_lru_hit_ratio": 0.177347868888808,
+  "estimated_optimal_waq_hit_ratio": 0.21407205427568624,
+  "estimated_relative_gain_percent": 20.70742976331068,
+  "paired_arrival_rates": [
+    2.4,
+    2.8,
+    3.2,
+    3.6,
+    4.0,
+    4.4,
+    4.8,
+    5.2,
+    5.6,
+    6.0,
+    6.4,
+    6.8,
+    7.2,
+    7.6,
+    8.0,
+    8.4,
+    8.8,
+    9.2,
+    9.6,
+    10.0,
+    10.4
+  ],
+  "audits": {
+    "numeric_statistics_match_archive": true,
+    "integer_optimum_matches_archive": true,
+    "scaled_hit_ratios_invariant_across_arrival_rates": true,
+    "uses_beta_equal_aR_minus_aH_not_final_footprint": true
+  }
+}

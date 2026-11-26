@@ -1,0 +1,526 @@
+e0e52623a535c8411cddc9efe8660444d9200d8efce469bde9cd1d00d46b7ee8  ./.gitignore
+7551e13f5bd053b5d3b1a08a9d63ea966c950db4fd280e8cf4c6b893030c0566  ./LICENSE
+5dd6a20845134104053d0bf8ef868440efaee04172b187d99f0219027c465019  ./LICENSE-DATA
+fecc35eeff40aff94c2f5a63a617c332638ed43217403bdad170a4d40d601ce1  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/E_1 Analysis.ipynb
+9aff66588e1544d7dfefc1274906c47837bf466d2f417cd7ca39d8cd61a0012f  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/exp1_qwen3_8b_sharegpt/summarize_mru_window.py
+16adabb4288e3b1758a9a6cfb403822ac65a7a25cf3311c792dc0fdd8b605ea2  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/exp1_qwen3_8b_sharegpt/system/Dockerfile
+fb3cc9759662b7855c7ac8398e728ae39c21e4ed6c04bd6d35fc4c84f5cf95f5  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/exp1_qwen3_8b_sharegpt/system/mooncake.json
+39203ed56071be24243b6c375f978d78cea7eb647c5ae4f0e5a01aaeb5ccaf15  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/exp1_qwen3_8b_sharegpt/system/prepare_arrival_rate_sweep.py
+8c71507257dd7166fd0238a4ce8514e9a1e38bdcb03636ceff3a40c185de3038  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/exp1_qwen3_8b_sharegpt/system/run_arrival_rate_sweep_mean135.sh
+85e966a4445cbabedc6d1728d2c65125cbd76e3b61a92cdf2911b37aa00c122d  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/exp1_qwen3_8b_sharegpt/system/run_experiment_1_mean150.sh
+bbb8ffc8686c69050159d56e9778a4476e9ba546d09da09c6503e7c81ca726ef  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/exp1_qwen3_8b_sharegpt/system/run_experiment_1_rate135.sh
+566abdffea8b2a5ea68a7e5fc9fe0214ca96d7b6ddfa1e9fb3c101fcd49ed0e6  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/exp1_qwen3_8b_sharegpt/system/run_experiment_1_sweep.sh
+b915b00c15d525a23b13aed867b0c00d9ae22de2f7a63e0648d96cff2e81c733  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/exp1_qwen3_8b_sharegpt/system/scripts/start_services.sh
+1207c74ace332b66fe655a20b638d82c730eec7ca060a8f1f02c18790f497468  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/exp1_qwen3_8b_sharegpt/system/scripts/stop_services.sh
+05e5f1f9391a959b6328cc75e3f0a6315682a593b50d54ec30c215c768c3e224  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/exp1_qwen3_8b_sharegpt/system/source/kv_cache_manager.py
+5820b1a7d314c56ea7a5c021aac67fb170b2f032da94333d3a8dfcb82e755628  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/exp1_qwen3_8b_sharegpt/system/source/proxy.py
+d2801988809fce0a681b4e7f7de570654f60717f21699a37725b490c647ef557  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/exp1_qwen3_8b_sharegpt/system/source/request.py
+fd5fa521f96d300277151ad3e8724511b8f58f7723c9d9889dc0253091538b07  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/exp1_qwen3_8b_sharegpt/system/source/scheduler.py
+725be1d9d451c0b0e48ed473e51fda05730d51945b4f99c55c2f17629086dc31  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/exp1_qwen3_8b_sharegpt/system/summarize_turn_block_hits.py
+dbcfd893e32ff98ce8f2c4a4300907a5263e990a53e4c0206c02d8585e200430  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/exp1_qwen3_8b_sharegpt/workload/analyze_workload.py
+a6093473666c958170cf5f03e40c25417815f851947552469cbe439264edd278  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/exp1_qwen3_8b_sharegpt/workload/compute_lru_empirical_estimator.py
+1f3383d8ada08506421784dcc8c6f8d3f0eb722dd108d6391a7b010d655075a5  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/exp1_qwen3_8b_sharegpt/workload/prepare_experiment_records.py
+d2a968fa5660576b65cdd2b12c0e597f26a153161bba5d852a4530217d5324fa  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/exp1_qwen3_8b_sharegpt/workload/prepare_sharegpt_multiturn_sample.py
+8c2b66bbad7a800c64c89b90cb5d11241fb3e755e6411c451d82f22de23a533f  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/instrumentation/mru-episode-v0221/Dockerfile
+a8a20a39f9e90443838cbe723e60bc5e992185d85e474d3033ea406dee22e6ce  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/instrumentation/mru-episode-v0221/block_pool.py
+ff8bcba643169c25fe3973f48bf30abbb94582ca54300a6cd74009e2e9852e00  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/instrumentation/mru-episode-v0221/kv_cache_utils.py
+29cc46fdbfb9821bd188f52b03a8cde1ce65550e8e6a9d904f59866cf1dfbe04  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/instrumentation/mru-episode-v0221/summarize_mru_episodes.py
+d29d56e96cf42df06b3e350e2af2397a24fd609f135480632decb66687c0f0cd  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/shared/benchmark/generate_multiturn_arrival_traces.py
+a06a76579457fd702e317d3048df10bc40b7dd803afb32e2c3b6e4d2a487be3b  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/code/shared/benchmark/run_multiturn_causal_benchmark.py
+e8c33c37e8e5abcfa1d5879724f169ed00365c4998d60fad7a5b619aa154496a  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/dataset/approximate_new_prefill_blocks_pmf_1000w_5000m.csv
+07ed01ac67545ce3745cdb7f097e611c5fe948d443e94555adbe86110ec77672  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/dataset/exact_new_prefill_blocks_pmf_1000w_5000m.csv
+d0640aeb167f434bab9db7d5e8e7281d197a1fcf8257cf8a0056fd3a66b88cb0  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/dataset/full_chat_prompt_tokens_pmf_1000w_5000m.csv
+5ba2881996d3478381db57b3c0f9d2cf9815546b8fcda3d958cf360dd315bc5f  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/dataset/full_hashed_prompt_blocks_pmf_1000w_5000m.csv
+f1ff6b4794855c370b6877d8a276c6645e0aa6b19bce10476268c1db982ff7c1  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/dataset/lru_empirical_estimator_1000w_5000m.json
+5785b0fadee6cac6126a5e2081d3fe0bbda7ce353d1238dc0fee59bc9686bdee  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/dataset/partial_no_hash_tail_tokens_pmf_1000w_5000m.csv
+4e5bea66be94fbe9c31833d54efa1a40e07ff6b1a5675746e8e638099cd8d51c  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/dataset/per_turn_number_summary_1000w_5000m.csv
+7aa7d49d20d381ee9e339c9d5b5df06cb4cdb7ca08fd810a421bfd9cdfa500ee  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/dataset/physical_prompt_blocks_pmf_1000w_5000m.csv
+141f67f3a40a12ab2e5d15b96369d2cc4fb03a104bcb6548a7b0faa2d0524be1  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/dataset/public_reconstruction_manifest.json
+7bb206acb57eae48711ab3e7ba79dcc1720be89040d76a3328c681fefe85b647  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/dataset/rebuild_workload.py
+b378d0ca99d484488f913fa85b85d7c12fff90e2bf29e6a754387e613f3853a7  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/dataset/reusable_full_prefix_blocks_pmf_1000w_5000m.csv
+3283a72682bc70fcd9ab4f4f5ebec60afa1cdfa0159e4d230d9446d63a452558  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/dataset/selected_distribution_summary.json
+f778941f5fba5fd058f7fbcd8ad30b25c36733bf9eeca0712d1011df0d13a828  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/dataset/selection_manifest.json
+5c5297cda474e620aef6e1ef97a9d2e176bcff9aa19261270182e8c77fdc8a72  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/dataset/session_trace_rate1p5_1000w_5000m.jsonl
+1df8df69e17c9e8caa26c9cc8c373696ee420c52a84e55ca3afaf654fed259e2  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/dataset/source_assistant_tokens_pmf_1000w_5000m.csv
+c7cc714ed68188014890a81d3c77b9c57a10ed151cc80833c4dbc3ce0f976b11  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/dataset/source_dataset_sampling_manifest.json
+b90ecd2a43770a551636cf5610e3c65517694d43a6a959784f8c0b17b7eb5a9a  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/dataset/source_records.jsonl
+425430d1e2efcfd14fcc17d6c8e2b90ba980143f4191b697f63190e0b234bd2d  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/dataset/turn_count_pmf_and_tail_1000w_5000m.csv
+563b0306889396ff134c7747168802791ce3a0d3718855b734e7d30b592da08b  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/dataset/turn_structure_1000w_5000m.jsonl
+4e12a9b1c222c08897354c737bc8948c91305b013e90d2371da20d6408c210f3  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/dataset/turn_token_block_records_1000w_5000m.jsonl
+faf7ca72a23bb133835dacf86854730614aad012b801e00fecc303ef6173be0d  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/dataset/user_message_tokens_pmf_1000w_5000m.csv
+7bad1ba8d6139489f4572f0115b2b49ea985a5e079e2c81c22219e263906dae4  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/docs/README.md
+83bfd938c5c212a5a19668a35d7b231273954f53f355a5dd1d6e142e22e0d4cf  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/arrival_rate_sweep/analyze_actual_prior_posterior.py
+162d27cb47c0212e9551277efcde554651b07ecbebee2e82757206d4d9f6f4da  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/arrival_rate_sweep/arrival_rate_actual_prior_posterior.csv
+90252f539d9d981027d5ab7d9de21157eea0c7134183e1bb9110f18b15709c6a  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/arrival_rate_sweep/rate0p5/requests.jsonl.summary.json
+f9cc15dd5bfb84336414cdbcff22dcbac3e0f9e5788bf3e45afa4ac460513e7a  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/arrival_rate_sweep/rate0p5/turn_block_hit_summary.json
+37f64f13279650d12c7c12fc0f2065b0ba094a6d2b9943fa81ae14d47de0ab74  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/arrival_rate_sweep/rate0p5/turn_block_hits.csv
+8ae90db3f0ce2bfc953fcd8dc0e1d419751f4b70aae87836e6a636232f59d4d1  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/arrival_rate_sweep/rate0p75/requests.jsonl.summary.json
+ec1f7c2c22932c792787289ebdbf2de72c332cb487626b43e8828f3d4ce81c1c  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/arrival_rate_sweep/rate0p75/turn_block_hit_summary.json
+ebc09d2071fc8035cdf702380cfbc3cd2457e6b786f1d05f1308c6419ce4aff4  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/arrival_rate_sweep/rate0p75/turn_block_hits.csv
+e740729efa24b3fc56aa327718fb5a78c4451e6ae475d9ebc2139ce8c08bde89  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/arrival_rate_sweep/rate1/requests.jsonl.summary.json
+988c339bad41219ef42db46eeb286770dd89a199f8bf4c8bd54175d346543e8b  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/arrival_rate_sweep/rate1/turn_block_hit_summary.json
+beaff00f25f6f31016adbc55e1dea8eb42bf70b37dd4d9de2313351d63327b73  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/arrival_rate_sweep/rate1/turn_block_hits.csv
+49534575fcb6270b47d4d908c549fcf90c4e3c216f53433ec30f97958e97447a  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/arrival_rate_sweep/rate1p25/requests.jsonl.summary.json
+47acbe23851b8c7268f5ed5d67b12d418d6d36faa97e6dc71b246d0e9fc1e643  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/arrival_rate_sweep/rate1p25/turn_block_hit_summary.json
+a22adc490cf83eb3dd21778a1fa9312f670bdae1fd44c9ad40f681e8466ada85  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/arrival_rate_sweep/rate1p25/turn_block_hits.csv
+68a975e1da3ff6dc102d44b60f2eaa5c0a56bd4861c62736cfb952dd4f8d0031  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/arrival_rate_sweep/rate1p5/requests.jsonl.summary.json
+7038a68f3be7fdcd31cf306279c0155b5024ed573c7d5633fa26b290b892f68f  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/arrival_rate_sweep/rate1p5/turn_block_hit_summary.json
+00487200f0d3375a7d364f52508cdf3e7a61b170833bc0cc576c2ee298df3f4a  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/arrival_rate_sweep/rate1p5/turn_block_hits.csv
+2d9d6973b88fee468ea353ef1e9d4cf42cb49cfe09d51fc9ede3068f9529bd42  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/arrival_rate_sweep/rate1p75/requests.jsonl.summary.json
+3b32a2670c29197117d54e551fc2b80184805b8742aab4beb149be611b592edf  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/arrival_rate_sweep/rate1p75/turn_block_hit_summary.json
+6e975f30632b3ac5ee4abe3b562651c558b27097310a93739a162977f03dfd42  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/arrival_rate_sweep/rate1p75/turn_block_hits.csv
+1302e1b4533c9ed4e79726eb4e1679d516f284a701f048d96881533ef632682e  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/arrival_rate_sweep/rate2/requests.jsonl.summary.json
+a1986581ed5d76b0c0b3b37dc12607889ce60cf0695ed8d2fa86b72b09c4d77c  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/arrival_rate_sweep/rate2/turn_block_hit_summary.json
+9b241e42427e825822e089bfa30f2bb6dc616704c366f77d2f4cd55d3a84bfdc  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/arrival_rate_sweep/rate2/turn_block_hits.csv
+eb71f4d5c8e89b6dac0ac1d131c301701a1248684d5678d3b3b983a10dc19fb4  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/figures/E1-2_arrival_rate_actual_prior_posterior_hit_ratio.png
+e4c53de03fb15137a51e7794617fa5c379bd2dbfc2badc468d4c16f65c0d0072  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/figures/E1-2_arrival_rate_estimator_errors.png
+0f730ebc0ad1215d26dde70e23cbadc38c7505973b83cfa69d1b88df01614e5e  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/figures/E1_actual_prior_posterior_hit_ratio.png
+d0c9324966c534918ef36869e5903ee3786af8d87403be3eb82798633c86dcbf  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/figures/E1_empirical_conversation_turn_distribution.png
+21bfe62bdeb913363425bd231c5c281f1def1a08e014cd46e28b781d5af0db41  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/figures/E1_new_kv_block_histogram.png
+d2304ce2fa49f5229d900337c1b0f3b5a2b4c1062e5188e3c0df449049e266a3  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/figures/E1_posterior_estimator_errors.png
+035cde8e411d9ebd8404351a8c419c7a39fe998ad4d297f098335c4df54b1193  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean105s/requests.jsonl.summary.json
+fc408386266c4b72744ef6e1135592e196851ffdf44dc0487f9af189c4e6a0ef  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean105s/turn_block_hit_summary.json
+4b7c83e5dca3b7b6b4c29e8585d710de038b3f9ed51789c68f8cec9c021d6159  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean105s/turn_block_hits.csv
+4a17a948c5b0ab9c04cef8622f627c0fac4871d6504f799dcdec6d8e8a59dcdc  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean120s/requests.jsonl.summary.json
+0eddb84ae4f22202ada50e6d6f1bbf32142bb682bc2e8e6ddbd93fd0e615eccc  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean120s/turn_block_hit_summary.json
+a59eb9241064d35661e19c51c79f65421bad218d154afdef1bf363187902882a  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean120s/turn_block_hits.csv
+68a975e1da3ff6dc102d44b60f2eaa5c0a56bd4861c62736cfb952dd4f8d0031  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean135s/requests.jsonl.summary.json
+7038a68f3be7fdcd31cf306279c0155b5024ed573c7d5633fa26b290b892f68f  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean135s/turn_block_hit_summary.json
+00487200f0d3375a7d364f52508cdf3e7a61b170833bc0cc576c2ee298df3f4a  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean135s/turn_block_hits.csv
+e1487e645463b9e9ab2d9399443d6caddca2d3c8ef66137d1445e21d7cf5202d  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean150s/requests.jsonl.summary.json
+496b225b91573f8e572d36a9f1b53b262bae8b20a3afc4023b2d8b122d2292f5  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean150s/turn_block_hit_summary.json
+2ef079f5a5bcd0391ad31a78f467433722a527220151e6a2d9c6cdc728a3c3f9  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean150s/turn_block_hits.csv
+f1db76d4040e1b80920fcca186fda1aeb968cf365a6ad25bebdb7de985f5fde6  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean165s/requests.jsonl.summary.json
+6a1398513e3ae43eeb952d759081351fd054ae3c6bd20c8c97b352df7db8dd9f  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean165s/turn_block_hit_summary.json
+98e502f34727e5dfaf21854c4a8297eca8982f8c3a865c778f8122024e26ba6b  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean165s/turn_block_hits.csv
+1c1b6c38f1efab2090fbe7269cb7fd5bf5da1d12af49b9b4ddee9ce8708ee674  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean180s/requests.jsonl.summary.json
+6a2a03a44ba7a1d6eb84f69ed417a86988cf09a263639640880c274c668e9ab1  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean180s/turn_block_hit_summary.json
+9840cd76ad6e3d456f2032c0f6ae9453ba9f45950341f035f89ee1e4945d8813  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean180s/turn_block_hits.csv
+0ba0e6a064ca16dacaf63901ff4c53876a6ee70f6d5aab003b9ded6d41f422aa  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean195s/requests.jsonl.summary.json
+0f9e7bfc52987144e85b585f32f9a43444562cad5d8f4a2e93e38e4c36a5228b  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean195s/turn_block_hit_summary.json
+2169d6e22055d66b32611fe66155f03971e9f900e19d9faafb8bc458cb04370b  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean195s/turn_block_hits.csv
+acecf88967fac602ee17eb95a7f43308fa2c5f1ae961b02add0e7be25c38919f  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean210s/requests.jsonl.summary.json
+f8b40f14af3ca33d4f773fafa20c1b99becd6891937d5287f5b1cf839e6743dc  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean210s/turn_block_hit_summary.json
+51c09255f0f8d7436933ed9f1a753d6f67a37265056654f311a163e30a4882c8  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean210s/turn_block_hits.csv
+1db96117aba6f2b1e449e1e333888816c88ec6a56f91b504a8ee3e441174d982  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean225s/requests.jsonl.summary.json
+ae02f7109949bf64a964de85e6923124e9c725eeb3c655f6dd4f4d3521950700  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean225s/turn_block_hit_summary.json
+6418ef730b7406e068b29629ddd04d546a8a1e5163d0eb94cf5b4db9a89cce46  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean225s/turn_block_hits.csv
+89ff255db9ac65dffcc1bc93defe186c5a5f170fd67bf09ad2ed22f0d44036a5  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean240s/requests.jsonl.summary.json
+3b8875db7f768de779a36f639c425e2a32c977aedb64160924e1613ac2baed69  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean240s/turn_block_hit_summary.json
+c680c4b9a5fe1a5ee4996ef0194d4dd59e79adb7e270ae64558a5b64540fe097  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean240s/turn_block_hits.csv
+40a807c68e110b07927c1893eae17d6e1750a7858831118cecc5f93b0c818a84  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean90s/requests.jsonl.summary.json
+830dd5eb225a68f3dc260da4965684cebfc71dadecdbff94c98702c622710260  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean90s/turn_block_hit_summary.json
+1a1bf1d04336d41a6bceeda1d4100396f9ac5f62ed825994f99082f4453149c9  ./LRU Hit Ratio Experiments/Experiment 1 - Qwen3-8B ShareGPT/outputs/mean_sweep/mean90s/turn_block_hits.csv
+1aa9909637f93922ff4660e436e17f763b726604383ee20de93dd8a19d203fc7  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/code/README.md
+b5e469d7a7601dd844ad69776c74d0fc40818c82f6fa04827b50043d107b9639  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/code/analysis/E_2 Analysis.ipynb
+1bb78d431b14a8d93d1b896376052241ff17ab799a915bce877251abfa664eb2  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/code/run_exponential_mean_one.sh
+ed08db577f1760da81d1ef741d05ac20586770d7ef4d0f4e2c071f93b7b8ed07  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/code/run_fixed_ar1_and_fixed_mit160.sh
+e650600e08afba1aa196da402556f5d469a6a8e59847addad8128ddf7577dccb  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/code/start_tp4_sharegpt_services.sh
+71290c548e59b53c9a301e84de119548bb9823f11c46da38789d49815f91d657  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/code/stop_tp4_sharegpt_services.sh
+6211a5e3355bac7ce7f9cb4ec06ed1c5f0210b1c6e2a0a5e798915d72d8eeb95  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/code/test_one_sharegpt_conversation.py
+e8c33c37e8e5abcfa1d5879724f169ed00365c4998d60fad7a5b619aa154496a  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/dataset/approximate_new_prefill_blocks_pmf_1000w_5000m.csv
+07ed01ac67545ce3745cdb7f097e611c5fe948d443e94555adbe86110ec77672  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/dataset/exact_new_prefill_blocks_pmf_1000w_5000m.csv
+d0640aeb167f434bab9db7d5e8e7281d197a1fcf8257cf8a0056fd3a66b88cb0  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/dataset/full_chat_prompt_tokens_pmf_1000w_5000m.csv
+5ba2881996d3478381db57b3c0f9d2cf9815546b8fcda3d958cf360dd315bc5f  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/dataset/full_hashed_prompt_blocks_pmf_1000w_5000m.csv
+5785b0fadee6cac6126a5e2081d3fe0bbda7ce353d1238dc0fee59bc9686bdee  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/dataset/partial_no_hash_tail_tokens_pmf_1000w_5000m.csv
+4e5bea66be94fbe9c31833d54efa1a40e07ff6b1a5675746e8e638099cd8d51c  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/dataset/per_turn_number_summary_1000w_5000m.csv
+7aa7d49d20d381ee9e339c9d5b5df06cb4cdb7ca08fd810a421bfd9cdfa500ee  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/dataset/physical_prompt_blocks_pmf_1000w_5000m.csv
+141f67f3a40a12ab2e5d15b96369d2cc4fb03a104bcb6548a7b0faa2d0524be1  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/dataset/public_reconstruction_manifest.json
+56184d980a40b748d924ab908e810047b2bcd40d49888581704c992d8619db28  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/dataset/qwen3_32b_public_config.json
+7bb206acb57eae48711ab3e7ba79dcc1720be89040d76a3328c681fefe85b647  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/dataset/rebuild_workload.py
+b378d0ca99d484488f913fa85b85d7c12fff90e2bf29e6a754387e613f3853a7  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/dataset/reusable_full_prefix_blocks_pmf_1000w_5000m.csv
+3283a72682bc70fcd9ab4f4f5ebec60afa1cdfa0159e4d230d9446d63a452558  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/dataset/selected_distribution_summary.json
+f778941f5fba5fd058f7fbcd8ad30b25c36733bf9eeca0712d1011df0d13a828  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/dataset/selection_manifest.json
+5c5297cda474e620aef6e1ef97a9d2e176bcff9aa19261270182e8c77fdc8a72  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/dataset/session_trace_rate1p5_1000w_5000m.jsonl
+1df8df69e17c9e8caa26c9cc8c373696ee420c52a84e55ca3afaf654fed259e2  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/dataset/source_assistant_tokens_pmf_1000w_5000m.csv
+c7cc714ed68188014890a81d3c77b9c57a10ed151cc80833c4dbc3ce0f976b11  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/dataset/source_dataset_sampling_manifest.json
+b90ecd2a43770a551636cf5610e3c65517694d43a6a959784f8c0b17b7eb5a9a  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/dataset/source_records.jsonl
+425430d1e2efcfd14fcc17d6c8e2b90ba980143f4191b697f63190e0b234bd2d  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/dataset/turn_count_pmf_and_tail_1000w_5000m.csv
+563b0306889396ff134c7747168802791ce3a0d3718855b734e7d30b592da08b  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/dataset/turn_structure_1000w_5000m.jsonl
+4e12a9b1c222c08897354c737bc8948c91305b013e90d2371da20d6408c210f3  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/dataset/turn_token_block_records_1000w_5000m.jsonl
+faf7ca72a23bb133835dacf86854730614aad012b801e00fecc303ef6173be0d  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/dataset/user_message_tokens_pmf_1000w_5000m.csv
+1aa9909637f93922ff4660e436e17f763b726604383ee20de93dd8a19d203fc7  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/docs/README.md
+f1211933b60e9f781cb32e030bdffd1e56c0ad0931addb4c9f03388b9829d9fe  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/figures/E2_empirical_conversation_turn_distribution.png
+6e77818d8b83d025f80f4559fc56bd260c5f210772413cb9d01c52a38b65b8aa  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/figures/E2_fixed_ar1_estimator_errors.png
+5da74473ebef4bd02960620a0e8b9c6bb4be738d1a7561e0552540314f7bc015  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/figures/E2_fixed_ar1_hit_ratio.png
+09b9c0ae512eff1f0a2b7c9e034e687338bd5442dfe686429f0c6b2c6bb178ef  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/figures/E2_fixed_ar1_latency.png
+8836a62feab36dd6f221377171d6cbb402962b143517a9e2b8709ee829d8e061  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/figures/E2_fixed_ar1_mit_sweep_results.csv
+74663c54d0d899512fd66caa7701ebf98113b0aed23f18097b9d271a7328d081  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/figures/E2_fixed_mit160_arrival_rate_sweep_results.csv
+0d2a663e2cc2bae5fbdb5e5d6ef1af3573cbc560fca9b9a425d56cde05839cad  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/figures/E2_fixed_mit160_estimator_errors.png
+f2cc40ff5bac5672dd1eff2b555a0450027c49132160c6fa5a7a29c832cd902c  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/figures/E2_fixed_mit160_hit_ratio.png
+3332ce7e0ccaf115385e7e1702158ffc876b41b488b0cb38f64cf16e79c60c42  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/figures/E2_fixed_mit160_latency.png
+0c2bd43b81322bf89988b04d9de9f8c3279935e0c84c2c4cde10f2b3306b88c7  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/figures/E2_new_kv_block_histogram.png
+f198bef37b257830702e11383bd438f640aed396989a75dd0a5e229776bdb93f  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean100s/requests.jsonl.summary.json
+248b7a5ea68189079e9ecce02de071b2edf162acc4bc1ecb16c3db9f4513d9c3  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean100s/turn_block_hit_summary.json
+fb73d7d8fba9bec59daa16f2b2c872b22ef21113c6b3807bdaae7fbee680ae9b  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean100s/turn_block_hits.csv
+6f10c2c1ebb901944806f1f9818588fe89c5e760e6d3499005273677896b8318  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean110s/requests.jsonl.summary.json
+fdea8aab59e3f0fa256593de5cfb12361a52339e89f311a0457077990ef06d01  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean110s/turn_block_hit_summary.json
+1589dae872610b5d8be5edbca38c01572d01141cc951fded5e44692454aa9963  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean110s/turn_block_hits.csv
+a86fc6481418ad10bd5722899e92472e366cc048c1b147b57acc7619ff9ba246  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean120s/requests.jsonl.summary.json
+82b6997dd093d69d104d31c3af903bb83a88b1888b848263051aaa561512a0a4  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean120s/turn_block_hit_summary.json
+5c42316c81e097aa5333d1df04238e3f4ef4efa27eebd02b7a5f3eab42199044  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean120s/turn_block_hits.csv
+7608e10f718b4b22c738161cd9cb3f62f506e1d8e0e16c91a83696a6a1a259d0  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean130s/requests.jsonl.summary.json
+a1296faa9d11c71bff5da7790e41a428038746dee9d8dea263b865efa0baf2af  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean130s/turn_block_hit_summary.json
+0e370251c96c85d839b0259508210fbce0712e68f7128f4b19c98e00acb46536  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean130s/turn_block_hits.csv
+eb4b1b4753b49f0e2e67df97912e86608ef49eb194a4175fa2226dfc3c0c80a8  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean140s/requests.jsonl.summary.json
+fb42a1a3594ca2998ea5f73ce4a567956dfcd990b28ee07e7bafc52f1096969b  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean140s/turn_block_hit_summary.json
+23a6884dc0adb96579371b0947ad1324317164039080466fc9a2b5d2a99f4ea3  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean140s/turn_block_hits.csv
+bc3bc0e9450cd4556c52f4168007ca6b51a3bfef005de87e42ddb3e7d331c734  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean150s/requests.jsonl.summary.json
+9f80c837bc49f4ede9c345b90a90611ea1d82bbbb960bdf63f733594293c8c57  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean150s/turn_block_hit_summary.json
+022b7526658c4079e34b6a95987581fd36067a7efeddd22f1b67af6759da523c  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean150s/turn_block_hits.csv
+69a667bca8f48aaedad22d3107b43a36c751196a96354408ed158955a88e7013  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean160s/requests.jsonl.summary.json
+624b485a867d4284c590def6fcbeeaaddc6cf2c3d78486eff7cc0bb2ea3b0459  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean160s/turn_block_hit_summary.json
+f2a6892bb3cdfdac778b6c3f17c9b02c1bdb084c9eef2d704e3f92c81a5ab95c  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean160s/turn_block_hits.csv
+2ccb9418e9633da1771a07bebc3bdf4d36da92c1522d9fe50a9bf8fcdb4a6421  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean170s/requests.jsonl.summary.json
+dd0ee04d29c92a7ca7650c2cc4cca88a9796bfb2c6cd0871f3f6a7884c98cdd6  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean170s/turn_block_hit_summary.json
+abd9884c349cce9cf4c1fccdacb50cb30fc8ab98dcdb7fafbb3ece4bbb70efaa  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean170s/turn_block_hits.csv
+e355762ad12d2af22568cd376df4042a5d5614ba02045db21f0da90822b23f3c  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean180s/requests.jsonl.summary.json
+6ec75c17c3826ef6d36839b4366353255303d02195eab73b276684f5a92fbfbe  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean180s/turn_block_hit_summary.json
+ad20213950ee607186d668d3cc505db77392f6f5532d3827852de98d76fef2c2  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean180s/turn_block_hits.csv
+d50ad79c609e0c6e75bb68217f797d34775b8ba49be16390185fbb9b534f536d  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean190s/requests.jsonl.summary.json
+0be8c0cc911e24c8fbabb813d6047ba0c34bd6b59f196165f4e232f7cd1a2b92  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean190s/turn_block_hit_summary.json
+9dccaca6d99af559e9c1bf892788bd980ec3cbb39951784947dda0c49f724790  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean190s/turn_block_hits.csv
+78b9648f1ecb31af8b64a01ce01212a083fd6211a348b0b91ff7b66984e5a9e7  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean200s/requests.jsonl.summary.json
+d981a2a62c2a90597beccc83736046c9d3c6864a93a002964d2c1f7337df15de  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean200s/turn_block_hit_summary.json
+77e4dd740af752e0c7d629b21915a063860adf5f06e48b01a3f3c0ecbba85f64  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean200s/turn_block_hits.csv
+6affce5753c6bb287e79974cf2fe73b9da891d0711dc8876eb1402353946c472  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean90s/requests.jsonl.summary.json
+6d849137043fb995ff535b61da9bb22e3fc57f2fdcd13d1973a6f14e52bff2bd  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean90s/turn_block_hit_summary.json
+1eab11ca12f69b73803de9889d8f0dbba93cbc1d3ed80a70c1b1928696a11380  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_ar1/mean90s/turn_block_hits.csv
+72b2656e1d5c06ae4240e94232f195643f5af73f5c381a6dae9bb5bcb44f121c  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_mit160/rate0p4/requests.jsonl.summary.json
+c9f822b070e405040f1c28ae57782cd143c0f73ed50aa0afbf21f945e2ba010a  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_mit160/rate0p4/turn_block_hit_summary.json
+da0e2254947b8574290f755004c614fda44bf905f0067903352122ffb39aa2e6  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_mit160/rate0p4/turn_block_hits.csv
+aa0a79dc89f09380e160c116e360ed3269f56b05b669b069026ff125e7c38069  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_mit160/rate0p6/requests.jsonl.summary.json
+e61aa37f98d42e36683b93d6a510ce7ff70c1b01846d7df482619c48c37b3d05  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_mit160/rate0p6/turn_block_hit_summary.json
+ad6631f53a5f7b9eb871a2e1dcaa7d852cfd77dcd5e837962fed28174d14374d  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_mit160/rate0p6/turn_block_hits.csv
+f64a52d3124b7ac49e964eb0bcb06f6f33150825e5eddb3ea8f16fcf972619ae  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_mit160/rate0p8/requests.jsonl.summary.json
+4482e8f2da86f062ff1a40a9446eaf217465eda27679b3211ae4a427b67a03b1  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_mit160/rate0p8/turn_block_hit_summary.json
+52b611c7aece8b21832610465371e21445398b2aadd01321de7687c1d1662d9b  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_mit160/rate0p8/turn_block_hits.csv
+69a667bca8f48aaedad22d3107b43a36c751196a96354408ed158955a88e7013  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_mit160/rate1/requests.jsonl.summary.json
+624b485a867d4284c590def6fcbeeaaddc6cf2c3d78486eff7cc0bb2ea3b0459  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_mit160/rate1/turn_block_hit_summary.json
+f2a6892bb3cdfdac778b6c3f17c9b02c1bdb084c9eef2d704e3f92c81a5ab95c  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_mit160/rate1/turn_block_hits.csv
+4e653f8a2ebae9487cd1b158e1c27c02989371211381cb0e80492bc348be09a1  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_mit160/rate1p2/requests.jsonl.summary.json
+2610cbb727a881bf63bb6d5cd989f2cec609bc2ee0f5d63d4e780d575654f9bd  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_mit160/rate1p2/turn_block_hit_summary.json
+24ec2d6d07c1ae4d216c455975939a2fab15d1205b33137ccef7af0f0e42fc03  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_mit160/rate1p2/turn_block_hits.csv
+945ca743742248c603ebb76130fd3a2b9ae7a41a61f42dae0d5f481c6fd56c11  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_mit160/rate1p4/requests.jsonl.summary.json
+8fc7c1a6ad57d7f5efd6b0c82507e9c708fabf437f263c3e39d431e004e2a8a7  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_mit160/rate1p4/turn_block_hit_summary.json
+6d998c15899bc5a697813673aacd01f3404c12f64f9b0de1c10bce4aa18471ee  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_mit160/rate1p4/turn_block_hits.csv
+1b69630dbd1c55c04b1f00cfcb8949a0ec7c391f9373ff4589602cbfc8eda6f8  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_mit160/rate1p6/requests.jsonl.summary.json
+a5ab367d99cf95e3aec73b36f5f75b688a17c39e41103230c6d26bdb87e5172e  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_mit160/rate1p6/turn_block_hit_summary.json
+fedd3d2aafaf64d29b82cb856af114a39513fe1386323557dcae6104371ef8cb  ./LRU Hit Ratio Experiments/Experiment 2 - Qwen3-32B ShareGPT/outputs/fixed_mit160/rate1p6/turn_block_hits.csv
+83eb731081fc6efcaf2bb19080469708c943f5304f720c6668efbf86c80a181f  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/code/E_3 Analysis.ipynb
+108736f84c5bec2fe3250219e5fd251d56005f06e71c28dc556bc6c431c1e801  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/code/exp3_qwen3_4b_wildchat/workload/analyze_estimator_inputs.py
+8b799998fdf545b199d643f61306e48c4679679e89a29d9dc97b9cae1699c2e1  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/code/exp3_qwen3_4b_wildchat/workload/extract_replacement_candidates.py
+acbb2c8a5ebe9341fbd2cac7933545d1a9658db947ef6ba776c576c03cd6afec  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/code/exp3_qwen3_4b_wildchat/workload/prepare_wildchat_multiturn_sample.py
+6ddbbe462249dfb061db93ef467c8c56629ae7a3cc250dbfde2656c609d1aa2c  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/code/exp3_qwen3_4b_wildchat/workload/rebuild_native_context_split.py
+849fd547ad3b94a933bd097aa2004982d4edb14f78e71d84e8903d3149343ac7  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/code/final_qwen3_4b_runner/create_container.sh
+fb3cc9759662b7855c7ac8398e728ae39c21e4ed6c04bd6d35fc4c84f5cf95f5  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/code/final_qwen3_4b_runner/mooncake.json
+f717de3885147e87615324eec0d01e700d860641c4825c07ca7aacff82177d95  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/code/final_qwen3_4b_runner/run_experiment_3_sweeps.sh
+2b4d64ecb5c069b74ba2d5b0936c8ce452bb4f959a5d0f5082c8023038c69104  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/code/final_qwen3_4b_runner/run_formal_arrival_one.sh
+66395a252813f34f1fb3a31858c39eaf7cd64819d82b2c9c93d12fd7535982fa  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/code/final_qwen3_4b_runner/run_formal_exponential_one.sh
+f1b0a4c2c71b18e6a2ee370294b99f5c61c964717406176a9fd7ede9aa233acf  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/code/final_qwen3_4b_runner/start_proxy.sh
+847a677163e6202bcdf75bf578c9c19d16ee3caebf04e4d5c152aa7ecf145184  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/code/final_qwen3_4b_runner/start_services.sh
+a80d41b99c2a666cc7b573f2c4adf52c64e33b8fd42b8717f6dd99637f49f814  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/code/final_qwen3_4b_runner/stop_services.sh
+5df31c139400df62c82f18ff19c15b9b311e3929e869f809891cd6d97495e2f6  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/code/final_qwen3_4b_runner/summarize_turn_block_hits_by_arrival.py
+8c2b66bbad7a800c64c89b90cb5d11241fb3e755e6411c451d82f22de23a533f  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/code/instrumentation/mru-episode-v0221/Dockerfile
+a8a20a39f9e90443838cbe723e60bc5e992185d85e474d3033ea406dee22e6ce  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/code/instrumentation/mru-episode-v0221/block_pool.py
+ff8bcba643169c25fe3973f48bf30abbb94582ca54300a6cd74009e2e9852e00  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/code/instrumentation/mru-episode-v0221/kv_cache_utils.py
+29cc46fdbfb9821bd188f52b03a8cde1ce65550e8e6a9d904f59866cf1dfbe04  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/code/instrumentation/mru-episode-v0221/summarize_mru_episodes.py
+d29d56e96cf42df06b3e350e2af2397a24fd609f135480632decb66687c0f0cd  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/code/shared/benchmark/generate_multiturn_arrival_traces.py
+a06a76579457fd702e317d3048df10bc40b7dd803afb32e2c3b6e4d2a487be3b  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/code/shared/benchmark/run_multiturn_causal_benchmark.py
+548e4c5d27c44dca105cfa49ac4fe239894b50aca38f3c764eaba6909b8fe22f  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/dataset/estimator_inputs_block128/estimator_input_summary.json
+9ac8f1b4229db09cccb77a43780ec89373cfe1be0e435511a6fb8074b704b666  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/dataset/estimator_inputs_block128/turn_count_pmf_and_tail.csv
+2bfaa2cac5a6cb7998963ec02aa2d73ceda0be51a652e437aa8f07ae660562d9  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/dataset/estimator_inputs_block128/turn_level_token_block_records.jsonl
+8a6a269943af83213050435a72191b4d49934c665b6805bcbc8e06ed9a6712ca  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/dataset/native40960_rebuild_manifest.json
+2d62a5e7e7d7176b63633fe37cc320ddefcb948a6edb2cbe4246f3b3e579f865  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/dataset/public_reconstruction_manifest.json
+bd44f2d3cbcdef8c6165fd7a8ee5b9863b2f048cb52e6ebcefd67bbf343975a3  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/dataset/rebuild_workload.py
+82c134131df074a20d24c2d10476e0c8304f07832a82b66f493585376d0179d7  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/dataset/source_dataset_sampling_manifest.json
+8203cbcb8e01809d0177db6a62354f22de2404a020149271a00cdf03a942ba71  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/dataset/source_records.jsonl
+8b9c4c97a9d271e785887a28dc7e5bed67b379a8fb22c8f76f68f819543d3500  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/docs/README.md
+4dcc8a02fafcf7136a9000fd5610c5946282a9e2e39bf7fdf357752f0372fe10  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/figures/E3-2_arrival_rate_actual_prior_posterior_hit_ratio.png
+3d5a29417a1083b58d50435f79c5db4113f34deec97a804e75ced836c11db0f9  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/figures/E3-2_arrival_rate_estimator_errors.png
+ac052a3ae1f16eda25bf3e456b07cfacc7c78ef85b8cb7ca835dcda01eff576b  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/figures/E3_actual_prior_posterior_hit_ratio.png
+a5406b92304662496a4de99b158043bf8290d5968190c97e0974646a63c469c4  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/figures/E3_empirical_conversation_turn_distribution.png
+a6172da7e2536a3b2f510be37b17654b5757299921189050f5cdc78c0d16590f  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/figures/E3_new_kv_block_histogram.png
+9e4e0baa327b0fbce013bd8e9dbded2b329ffcd1a49b20df3da012674904bd81  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/figures/E3_posterior_estimator_errors.png
+81297843c436eeab6957288ff80fa71e19846867fbde656196266553d7907c77  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_ar2/mean10s/requests.jsonl.summary.json
+66fce9a8cf498872324fc4f2ef26cff5b331d3ba5107ca2322c1ff3e6495f27f  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_ar2/mean10s/turn_block_hit_summary.json
+5543431095ba21879043e9a96d071a0112548d90c64d39c46d8a78c252542b2c  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_ar2/mean10s/turn_block_hits.csv
+bec70d4fff76b7c14865e5f00e26b0c10cce2d46a4e1fd4d646ea5b51f330979  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_ar2/mean12p5s/requests.jsonl.summary.json
+579c203cbed79cbe1fa3daef37d2c21e0e79b26a835422ce0c61a688ec8549ed  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_ar2/mean12p5s/turn_block_hit_summary.json
+3bdc85924006cdd0b44c497e531ab4c7bacf5f6d65139c94eaba9ecf5f52656f  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_ar2/mean12p5s/turn_block_hits.csv
+a4d8a4ba363ef85196ccdbafa528ffe0c4aadafb66e3351c1bd16d8f1606bde4  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_ar2/mean15s/requests.jsonl.summary.json
+57c1493716d9d33c8b5049b3b46784572e87fd52f54acc8b1782400a671a475d  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_ar2/mean15s/turn_block_hit_summary.json
+4505e166900550b53ddcbc5e6829c1deaa6c85bb8ed763c600c8917afe2a378d  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_ar2/mean15s/turn_block_hits.csv
+11cb5a4089031cdd8cbcd78a6a4bd2f5e5d81bb1bebc27689c202f84a50e771d  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_ar2/mean17p5s/requests.jsonl.summary.json
+d3033f4b35c0fb35877272d019a02d3b6ceeacc4f9a2bc219d7fa9ef8075261a  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_ar2/mean17p5s/turn_block_hit_summary.json
+65c0fc64e89beebda28f59391696794f35e86245eab6c26667d3d62524445651  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_ar2/mean17p5s/turn_block_hits.csv
+b035f81ae20f7e0c91368861ef0be692730ad97f28932af56c04c0734cbe36ad  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_ar2/mean20s/requests.jsonl.summary.json
+2c93e08832bb96170b4469f2c888df9c703b88e8070a94ba0bbc16cd70878018  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_ar2/mean20s/turn_block_hit_summary.json
+ff00a4607614584d33953988e2fddeefa38640e8d9ed04025416ed24e42a94b0  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_ar2/mean20s/turn_block_hits.csv
+cd6412164eb3d229e3c5a52a32c84a83d5cf687baa47457cc789c1d095dbdc60  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_mia12p5/rate1/requests.jsonl.summary.json
+c7adafcf204b3c18b51dc8d52a94243f86216097540daca025fb439e6fc7e7b5  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_mia12p5/rate1/turn_block_hit_summary.json
+494c6e36afa0de5262c49fafb5f4c6c358d7d749b5c99e4b50896243b4d92de4  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_mia12p5/rate1/turn_block_hits.csv
+b46a95a44b82b71d7ba7f4281083bef57ce2350d08ffbc72873de3ce6ba8fb44  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_mia12p5/rate1p5/requests.jsonl.summary.json
+ffc77bc3ce578f5b2d8d47bf4679adcac2c6f440d6d77af483a576df60f2ed24  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_mia12p5/rate1p5/turn_block_hit_summary.json
+0965e2658ffbcd5735fdea3d3b73c7e48fa746174e478552d886a3f35c648fcd  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_mia12p5/rate1p5/turn_block_hits.csv
+bec70d4fff76b7c14865e5f00e26b0c10cce2d46a4e1fd4d646ea5b51f330979  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_mia12p5/rate2/requests.jsonl.summary.json
+579c203cbed79cbe1fa3daef37d2c21e0e79b26a835422ce0c61a688ec8549ed  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_mia12p5/rate2/turn_block_hit_summary.json
+3bdc85924006cdd0b44c497e531ab4c7bacf5f6d65139c94eaba9ecf5f52656f  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_mia12p5/rate2/turn_block_hits.csv
+b283870a6480006c8782ca35a3c0f5e3c93bc4cd119179fb11a61598ae759a55  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_mia12p5/rate2p5/requests.jsonl.summary.json
+9d016aafce66e2b728f30fd6d5ceb0ee8bcc4f6186fd6883535f36c9adae7dd4  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_mia12p5/rate2p5/turn_block_hit_summary.json
+622ce4d7d3b78d32a1a2bc9ba649fcc7872f2e1a5dfc35c89406b934e17c9f1b  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_mia12p5/rate2p5/turn_block_hits.csv
+9b80e14d155682081c85d71fc3e9b3f91e316c5c15376c1b00c5a6a336747ec5  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_mia12p5/rate3/requests.jsonl.summary.json
+f4e155e931a89b6c4495f87125a00ca6bfe63868293b992a832d41ccfb07c0b7  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_mia12p5/rate3/turn_block_hit_summary.json
+e0dbc0bf636d69b3fccc95939f7b9a5adf11cdb4b89553b2a9877875c91ae319  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_mia12p5/rate3/turn_block_hits.csv
+0eaa6e3af9fc0a6697792772ab83b9735c9b7b0ce4ed5782683da59c81ba1b1f  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_mia12p5/rate3p5/requests.jsonl.summary.json
+3f61372e0bdba5ad56a9643b745eb6f48deb79a39bf0266f3342c51b1857e7c6  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_mia12p5/rate3p5/turn_block_hit_summary.json
+8a6a718d63ecd19c670f3f3fd901efe73fa5b9ce9410a9b76df6f00d5a7a0fec  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_mia12p5/rate3p5/turn_block_hits.csv
+9db526e0508cdbc162e76341b9e3904ee5bbe0b9a0c140c73c9f04e18b318b86  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_mia12p5/rate4/requests.jsonl.summary.json
+b85db9780cc3ed29b23ef6115b857c2520f7030052b1b686ee4e1302069ab4fd  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_mia12p5/rate4/turn_block_hit_summary.json
+c14468cf4d6dbfce8696c3440b22590f3d594b6f34ae37196e3b02086d8af919  ./LRU Hit Ratio Experiments/Experiment 3 - Qwen3-4B WildChat/outputs/fixed_mia12p5/rate4/turn_block_hits.csv
+ee0d3fcdd4d5114c98a6f8ec2cf2308837581e1c97b18b4c2bc2190299f5600f  ./LRU Hit Ratio Experiments/README.md
+051e793891a19d1a9a0bb93a4c048b5c8408991a4fad19d55c3b54a575300fe9  ./NOTICE
+35cf44648fc369789715df24898b56cd700d35dfa556e7e72786654835f7940d  ./README.md
+3c33ba5b655d286ec30dfe8f0f235d68a243fb003fce2d9c2a77dfc842fbeed9  ./WAQ-LRU/A/code/quota_optimization/quota_optimization_result.json
+b849af4eaff63f0db8540dd893fe9cc687330eadad2f277e9396a2d01ba50574  ./WAQ-LRU/A/dataset_ids.jsonl
+88a81e98866c6a288bb02d135e82fc138032b1808c6ed2eaa3a6a53ecf138657  ./WAQ-LRU/A/practical_mcm_statistics.json
+222dd1a63427432b68edbc46175658bc84839feba6a7263a49b64ae4837c4a1c  ./WAQ-LRU/A/results_summary.csv
+1e662e00f6ff30870cc463708a1d0a386cdeb458dac68d2bb5b345e064b2d0ea  ./WAQ-LRU/A/traces/ar2p4/manifest.json
+c527b303098b4ed91f711bc2bc7cd97f176ecf96ec5f4b1a9522ba8519febd60  ./WAQ-LRU/A/traces/ar2p4/session_trace.jsonl
+373b652f4d6532c738eaa0d1334b6737bcc9c1ca3a4877e2ef22a40f2dcee1e0  ./WAQ-LRU/A/traces/ar2p4/turn_plan.jsonl
+fedfe8140a527a4b3270375b23ae9001a6c48cd1f412d3972e439a2a2360df95  ./WAQ-LRU/A/traces/ar2p8/manifest.json
+92714b193c073e04b084007f8620a33a12ec3a3f3d4263e9f9ab817eff854838  ./WAQ-LRU/A/traces/ar2p8/session_trace.jsonl
+373b652f4d6532c738eaa0d1334b6737bcc9c1ca3a4877e2ef22a40f2dcee1e0  ./WAQ-LRU/A/traces/ar2p8/turn_plan.jsonl
+c9991d6826346a186f58544601349b8791eab147471723b19f9bf5ec55f6d6c3  ./WAQ-LRU/A/traces/ar3p2/manifest.json
+45eb417037e33182424d6b8a0fe566bffc88f5c771b06301676693d2febe2063  ./WAQ-LRU/A/traces/ar3p2/session_trace.jsonl
+373b652f4d6532c738eaa0d1334b6737bcc9c1ca3a4877e2ef22a40f2dcee1e0  ./WAQ-LRU/A/traces/ar3p2/turn_plan.jsonl
+e9e1c991f4a984ac9fc52f68b34c5649eb448fca799fb5f022bd9035d4e781d8  ./WAQ-LRU/A/traces/ar3p6/manifest.json
+1647909bb7f872ebf0cec71ed63ad981051235baa5f3d0c45024e86f7144abf0  ./WAQ-LRU/A/traces/ar3p6/session_trace.jsonl
+373b652f4d6532c738eaa0d1334b6737bcc9c1ca3a4877e2ef22a40f2dcee1e0  ./WAQ-LRU/A/traces/ar3p6/turn_plan.jsonl
+2db341c215e8e70d0e4b910ffb278ab199ef73365d0382fe11f0d74da245b0ce  ./WAQ-LRU/A/traces/ar4p0/manifest.json
+791f55cefd48db2c79b70fcf949ba17f21d0219072d6791f6c7d5db0d9c49244  ./WAQ-LRU/A/traces/ar4p0/session_trace.jsonl
+373b652f4d6532c738eaa0d1334b6737bcc9c1ca3a4877e2ef22a40f2dcee1e0  ./WAQ-LRU/A/traces/ar4p0/turn_plan.jsonl
+5ace53832f93b68c521cead0aed99055f03b410790b4c04a930471d94b590f78  ./WAQ-LRU/A/traces/ar4p4/manifest.json
+6dd9d22e634211796c922f791f131921b8a323b6157031fdf787d81bb11680f3  ./WAQ-LRU/A/traces/ar4p4/session_trace.jsonl
+373b652f4d6532c738eaa0d1334b6737bcc9c1ca3a4877e2ef22a40f2dcee1e0  ./WAQ-LRU/A/traces/ar4p4/turn_plan.jsonl
+6834838eb0756b74ca8c7e2d682adbde01d68bb642a30e6152fa6ae766af747c  ./WAQ-LRU/A/traces/ar4p8/manifest.json
+dc9455eddcd0ff20caf838bb67e7ba91cfe2bc1cae3a9d317b1417e9cbfeff0c  ./WAQ-LRU/A/traces/ar4p8/session_trace.jsonl
+373b652f4d6532c738eaa0d1334b6737bcc9c1ca3a4877e2ef22a40f2dcee1e0  ./WAQ-LRU/A/traces/ar4p8/turn_plan.jsonl
+1e553e5c02d06a4be5cf98a0134e35e6d7034a0f529196a5368992017374ee9c  ./WAQ-LRU/A/traces/ar5p2/manifest.json
+ee44f9c130e530cbb2f35422b2a21c0761ac1f97ef90344a159b65e26dface66  ./WAQ-LRU/A/traces/ar5p2/session_trace.jsonl
+373b652f4d6532c738eaa0d1334b6737bcc9c1ca3a4877e2ef22a40f2dcee1e0  ./WAQ-LRU/A/traces/ar5p2/turn_plan.jsonl
+3f9c4af0fdae66dc5f3fd77401dca65caa57d19785d6ad9f8d0944187265a420  ./WAQ-LRU/A/traces/ar5p6/manifest.json
+e221412cdbd6cada160cad8ce146fd9ff37fca8dc359deb7a428a008f3a2337b  ./WAQ-LRU/A/traces/ar5p6/session_trace.jsonl
+373b652f4d6532c738eaa0d1334b6737bcc9c1ca3a4877e2ef22a40f2dcee1e0  ./WAQ-LRU/A/traces/ar5p6/turn_plan.jsonl
+75bdd6aed39430aba2927fef5117931e8062f5a549474080d1f93dc3a90925e1  ./WAQ-LRU/A/traces/ar6p0/manifest.json
+75663d1d80944fa289f4d2ff5f2865c48ee2bab794820ad09d2ab2aa381dda93  ./WAQ-LRU/A/traces/ar6p0/session_trace.jsonl
+373b652f4d6532c738eaa0d1334b6737bcc9c1ca3a4877e2ef22a40f2dcee1e0  ./WAQ-LRU/A/traces/ar6p0/turn_plan.jsonl
+091ac20faab9600176e332044c2a48fc168182704e8ee6ef7c8ead28301a92e2  ./WAQ-LRU/A/traces/ar6p4/manifest.json
+0eacf03150bf575877eb167114a6402011acae8791d516f7c3db044a71e20f20  ./WAQ-LRU/A/traces/ar6p4/session_trace.jsonl
+373b652f4d6532c738eaa0d1334b6737bcc9c1ca3a4877e2ef22a40f2dcee1e0  ./WAQ-LRU/A/traces/ar6p4/turn_plan.jsonl
+40f6e61edf5d5fc2ed30afb2bb79d36105939d1d27750e59468d2f6f11d8c799  ./WAQ-LRU/B/code/quota_optimization/quota_optimization_result.json
+82c3d15a44bc28d2218bab0d15da44d52ea223638797e3698ca97893214e6c7a  ./WAQ-LRU/B/dataset_ids.jsonl
+cba09b290d7726f20fd566ecb315a54df550d3b05c8f165c5cdf9cf291e7c92c  ./WAQ-LRU/B/practical_mcm_statistics.json
+760560bd0bf615f478dc052da0051d43bbb97f691f7be55bf99716d3dcb27c42  ./WAQ-LRU/B/results_summary.csv
+3a18caeb820d78c655e571d66b5f5ffa0789caa866fb69901ef9e1a2a0b1679d  ./WAQ-LRU/B/traces/ar2p4/manifest.json
+16985f8cc876a644c6b82cb170f3247f17a1ca2433b4e4cc7e153730fb9b8a6e  ./WAQ-LRU/B/traces/ar2p4/session_trace.jsonl
+c46e05bb1d7f62c35fe2265a5a035f512596713bbbfe6f60e636724985c0c2f9  ./WAQ-LRU/B/traces/ar2p4/turn_plan.jsonl
+f3a0c04a1e73360890b5d059021876779566c0adc7061afc17511cd4f2faba0a  ./WAQ-LRU/B/traces/ar2p8/manifest.json
+0e849e1ec05b6301bb49bc9f46f9a3ac1d89d5d836311a985193ccd4f60ba859  ./WAQ-LRU/B/traces/ar2p8/session_trace.jsonl
+c46e05bb1d7f62c35fe2265a5a035f512596713bbbfe6f60e636724985c0c2f9  ./WAQ-LRU/B/traces/ar2p8/turn_plan.jsonl
+221ff8a3739c27f940f2abf2f0b570fb94377b6d0bd039f3bf4bfc46044d59d2  ./WAQ-LRU/B/traces/ar3p2/manifest.json
+49805950d9598d3d41b1c0d57a252ae358211eeaa7ab7d978aa2b91fecba6371  ./WAQ-LRU/B/traces/ar3p2/session_trace.jsonl
+c46e05bb1d7f62c35fe2265a5a035f512596713bbbfe6f60e636724985c0c2f9  ./WAQ-LRU/B/traces/ar3p2/turn_plan.jsonl
+bcc86c51109bd210a076f0576267ebe92c8a6a2c5fde46f0ac3012d979021647  ./WAQ-LRU/B/traces/ar3p6/manifest.json
+3dca3f6751c7cba7c0d38df4426c8c79e83b57f07c0eaedce13ae83c93ff634d  ./WAQ-LRU/B/traces/ar3p6/session_trace.jsonl
+c46e05bb1d7f62c35fe2265a5a035f512596713bbbfe6f60e636724985c0c2f9  ./WAQ-LRU/B/traces/ar3p6/turn_plan.jsonl
+1bcbda6ebcde8a39fc1588c2b3f0bc3376f02a3be9d47f8602863290b3341370  ./WAQ-LRU/B/traces/ar4p0/manifest.json
+fdffb2e2ca94bb2a6aacce571b349592f99c693f094e3ce2dccfc08ef64993d1  ./WAQ-LRU/B/traces/ar4p0/session_trace.jsonl
+c46e05bb1d7f62c35fe2265a5a035f512596713bbbfe6f60e636724985c0c2f9  ./WAQ-LRU/B/traces/ar4p0/turn_plan.jsonl
+411ff8f6cda0141b75d32ff295bc458f17f137af1ec38982800913b9d753360f  ./WAQ-LRU/B/traces/ar4p4/manifest.json
+5307c4f56c04c857b618c762faabc8061b03c3b78ae2a1314b451d6ec6c3f108  ./WAQ-LRU/B/traces/ar4p4/session_trace.jsonl
+c46e05bb1d7f62c35fe2265a5a035f512596713bbbfe6f60e636724985c0c2f9  ./WAQ-LRU/B/traces/ar4p4/turn_plan.jsonl
+b6e16314188837bc7fd68a307ae359b5e93579ac640ed42b75fc9e558786830a  ./WAQ-LRU/B/traces/ar4p8/manifest.json
+67d30dce43bc2cfc8f8d1da3ff2a633b98c961772b31154b0af275c2613a6bf0  ./WAQ-LRU/B/traces/ar4p8/session_trace.jsonl
+c46e05bb1d7f62c35fe2265a5a035f512596713bbbfe6f60e636724985c0c2f9  ./WAQ-LRU/B/traces/ar4p8/turn_plan.jsonl
+2bba4885231cf6db09b5bd7d039f8a4ac48591f8b0810a9216230af4605eb399  ./WAQ-LRU/B/traces/ar5p2/manifest.json
+b19d32dc57ed548c9f23373d8972d9a949eaefc4fe0a191007b801fdc5705787  ./WAQ-LRU/B/traces/ar5p2/session_trace.jsonl
+c46e05bb1d7f62c35fe2265a5a035f512596713bbbfe6f60e636724985c0c2f9  ./WAQ-LRU/B/traces/ar5p2/turn_plan.jsonl
+cc01f62ad06b13130a09ce359f0918f935d46a7d0c301a3694802f7c8c5644ae  ./WAQ-LRU/B/traces/ar5p6/manifest.json
+05478cfb4192183be3f5ea496feacea0c970da596c99c7f86dd1068c34f5406b  ./WAQ-LRU/B/traces/ar5p6/session_trace.jsonl
+c46e05bb1d7f62c35fe2265a5a035f512596713bbbfe6f60e636724985c0c2f9  ./WAQ-LRU/B/traces/ar5p6/turn_plan.jsonl
+72a302bd1d91cc4d019ada948b60772d4d10edb41fac19f755b8e3809607483e  ./WAQ-LRU/B/traces/ar6p0/manifest.json
+357f0f4f14d0d52de9970ce3f8f516ddf00d3accfed72d7c99eba719516b0090  ./WAQ-LRU/B/traces/ar6p0/session_trace.jsonl
+c46e05bb1d7f62c35fe2265a5a035f512596713bbbfe6f60e636724985c0c2f9  ./WAQ-LRU/B/traces/ar6p0/turn_plan.jsonl
+20910dabc65e922fc1cc8a5a1d426e07b846dfa9fc9c3e6580c2f81d511f163c  ./WAQ-LRU/B/traces/ar6p4/manifest.json
+d22547e9c5e9b923e373f47eb5013894b79199859d26962810a93483ef9ab6a8  ./WAQ-LRU/B/traces/ar6p4/session_trace.jsonl
+c46e05bb1d7f62c35fe2265a5a035f512596713bbbfe6f60e636724985c0c2f9  ./WAQ-LRU/B/traces/ar6p4/turn_plan.jsonl
+14aa25c0c5d033eea024ff529614b09bff68e0ad1fabb2aea7fdb55a91ca33fe  ./WAQ-LRU/B/traces/ar6p8/manifest.json
+b76ad573edd7f6ce6c3f917589d1e5b1b733a539bbd5ebcc52c0d97432246ffe  ./WAQ-LRU/B/traces/ar6p8/session_trace.jsonl
+c46e05bb1d7f62c35fe2265a5a035f512596713bbbfe6f60e636724985c0c2f9  ./WAQ-LRU/B/traces/ar6p8/turn_plan.jsonl
+7dc8da8147ed7e7a1f6e04e3e1e56a59da2a7cb4cd1f8e6e11bceaf52652f44d  ./WAQ-LRU/B/traces/ar7p2/manifest.json
+934699f52455df0d1409271ab0c9422daab417d46848836a4d2ad3c8e68d2849  ./WAQ-LRU/B/traces/ar7p2/session_trace.jsonl
+c46e05bb1d7f62c35fe2265a5a035f512596713bbbfe6f60e636724985c0c2f9  ./WAQ-LRU/B/traces/ar7p2/turn_plan.jsonl
+d810041017267442e45ef0ffb15b7f7ea8a5e689808030bad4782fce5edd1af2  ./WAQ-LRU/B/traces/ar7p6/manifest.json
+9f6d7a004d2d01c586b700c34a3282ac6a731f2df0ff12a6b484545b8b403ae1  ./WAQ-LRU/B/traces/ar7p6/session_trace.jsonl
+c46e05bb1d7f62c35fe2265a5a035f512596713bbbfe6f60e636724985c0c2f9  ./WAQ-LRU/B/traces/ar7p6/turn_plan.jsonl
+2415d43549c4292864fe1cbdb147a0864ddcc6bcaa8ff1ddd876b8004544f741  ./WAQ-LRU/B/traces/ar8p0/manifest.json
+a4a9517e005c55e9d52bce060948dadd398a99fe00b8c67a75e6889c8aa539b5  ./WAQ-LRU/B/traces/ar8p0/session_trace.jsonl
+c46e05bb1d7f62c35fe2265a5a035f512596713bbbfe6f60e636724985c0c2f9  ./WAQ-LRU/B/traces/ar8p0/turn_plan.jsonl
+017c5dc813aadbb799dea200fb0992bcd5da13f3cd6458b676c4e5272e9126b4  ./WAQ-LRU/B/traces/ar8p4/manifest.json
+799ed9b7dd5babe204ea92bbf4d01d1a46c50ff40b6d41d2729e9737c41e0a33  ./WAQ-LRU/B/traces/ar8p4/session_trace.jsonl
+c46e05bb1d7f62c35fe2265a5a035f512596713bbbfe6f60e636724985c0c2f9  ./WAQ-LRU/B/traces/ar8p4/turn_plan.jsonl
+661b286b69c2df5fb4fc38caa6ca0e1a7006948bcbc0a817e87572173e22521a  ./WAQ-LRU/B/traces/ar8p8/manifest.json
+f972f81e1b46f3b2bacfa668a34c666716c84d937ac75a638eb843dd705e06ec  ./WAQ-LRU/B/traces/ar8p8/session_trace.jsonl
+c46e05bb1d7f62c35fe2265a5a035f512596713bbbfe6f60e636724985c0c2f9  ./WAQ-LRU/B/traces/ar8p8/turn_plan.jsonl
+7fdc361c251c35dc8e7057da35801b9c7866ed124e24e9218961598fc622dc5a  ./WAQ-LRU/B/traces/ar9p2/manifest.json
+f359591c8efa8dcfbe0efe3ddd4a42114f16db6e825e1e1c29998232647ee30d  ./WAQ-LRU/B/traces/ar9p2/session_trace.jsonl
+c46e05bb1d7f62c35fe2265a5a035f512596713bbbfe6f60e636724985c0c2f9  ./WAQ-LRU/B/traces/ar9p2/turn_plan.jsonl
+cda97a5b15970a453b0cd11ae8c6461dadb9463c4c06d49c946a5b9d26f24dd0  ./WAQ-LRU/B/traces/ar9p6/manifest.json
+c1c0249fb24690428985222febdb6ac9dbbb716650e60ff5e4ba127d52d02d7d  ./WAQ-LRU/B/traces/ar9p6/session_trace.jsonl
+c46e05bb1d7f62c35fe2265a5a035f512596713bbbfe6f60e636724985c0c2f9  ./WAQ-LRU/B/traces/ar9p6/turn_plan.jsonl
+716311764fc66733e76034ec3a2a81a15d4e97fcc830284339b9b606a43f0ae5  ./WAQ-LRU/C/code/quota_optimization/quota_optimization_result.json
+4f6585e7e066453c268bd8a2c751d5ec97e40cf71a34a81bb91810ba31418bb1  ./WAQ-LRU/C/dataset_ids.jsonl
+05c19b50837de82b100f11f87e1e6f4ba5a0aa59756c396a015e95cd07b7625e  ./WAQ-LRU/C/practical_mcm_statistics.json
+fbb7c5e36cef8acef172f5e8ce9001f6077088327c573db1185824d7a15176a3  ./WAQ-LRU/C/results_summary.csv
+b132ef95e7beb24bf1d5706428537aa269c568db4dd885cec850c6ee16e92fa8  ./WAQ-LRU/C/traces/ar10p0/manifest.json
+520d4406c5f80bf0dd3da2e8cc957fac78676d8ee5443846ee4a399329ff39cb  ./WAQ-LRU/C/traces/ar10p0/session_trace.jsonl
+7fa6348f33198b712c0366e1a9d3d25def7df52c1c4a69247ea470ef1aa35db8  ./WAQ-LRU/C/traces/ar10p0/turn_plan.jsonl
+e1c6d5a191e64dec28f3c43a958b9c52806570817d8ee95253b6601805c19689  ./WAQ-LRU/C/traces/ar10p4/manifest.json
+a92874120bde1293b9d878e02485c60ba2828080bf4f999f785344d6142d032c  ./WAQ-LRU/C/traces/ar10p4/session_trace.jsonl
+7fa6348f33198b712c0366e1a9d3d25def7df52c1c4a69247ea470ef1aa35db8  ./WAQ-LRU/C/traces/ar10p4/turn_plan.jsonl
+5a4944b024ea75057cdb77baf67ff459292096d3df125f878fc94e6ee20bf852  ./WAQ-LRU/C/traces/ar2p4/manifest.json
+a351a7a491a55cae0f00c43972df972568019b044ae0d6c63430123d211a14df  ./WAQ-LRU/C/traces/ar2p4/session_trace.jsonl
+7fa6348f33198b712c0366e1a9d3d25def7df52c1c4a69247ea470ef1aa35db8  ./WAQ-LRU/C/traces/ar2p4/turn_plan.jsonl
+3e5fde13c8f49c6c28eb0064340f1b8894837b65256873d4aab0c1c3e88ebad7  ./WAQ-LRU/C/traces/ar2p8/manifest.json
+1f3e5e4206b7152bf9282a8420f98e3b2637d77ca5c9f4afe021a95f708beb7c  ./WAQ-LRU/C/traces/ar2p8/session_trace.jsonl
+7fa6348f33198b712c0366e1a9d3d25def7df52c1c4a69247ea470ef1aa35db8  ./WAQ-LRU/C/traces/ar2p8/turn_plan.jsonl
+4a5a260f70a7d7daecedd1eb37b6be6bb06c5d1ac709be05b38d097eb5eb64ef  ./WAQ-LRU/C/traces/ar3p2/manifest.json
+dd9e1387b8a1694ca024cef0e02d08d015fb790e6264b22cece3df3b50e0ce7f  ./WAQ-LRU/C/traces/ar3p2/session_trace.jsonl
+7fa6348f33198b712c0366e1a9d3d25def7df52c1c4a69247ea470ef1aa35db8  ./WAQ-LRU/C/traces/ar3p2/turn_plan.jsonl
+68f2678c9768c5f2716a26027b5fe8c1df7a576f958e7fee42a075d8bf054ec5  ./WAQ-LRU/C/traces/ar3p6/manifest.json
+fc560ecf58d4447f04910f13416772a2737f99920289e54f3fcb55eb35715ded  ./WAQ-LRU/C/traces/ar3p6/session_trace.jsonl
+7fa6348f33198b712c0366e1a9d3d25def7df52c1c4a69247ea470ef1aa35db8  ./WAQ-LRU/C/traces/ar3p6/turn_plan.jsonl
+ecf80ab37c2560a5ff740185bc005a5ab44facde0545862684ab733dbfd12d9f  ./WAQ-LRU/C/traces/ar4p0/manifest.json
+69b5093ab242df95e00ebe39977dce8e03e011da676f264ddf0370f7070d8333  ./WAQ-LRU/C/traces/ar4p0/session_trace.jsonl
+7fa6348f33198b712c0366e1a9d3d25def7df52c1c4a69247ea470ef1aa35db8  ./WAQ-LRU/C/traces/ar4p0/turn_plan.jsonl
+530c842d2c28894b8cb0a5b3a3b2e184ac685f43f62d61b9c0e01f37f91b18f9  ./WAQ-LRU/C/traces/ar4p4/manifest.json
+723edb9772d3df196c06a85d52448f277758d3eb5f9a50694cbb6643df1cfa8e  ./WAQ-LRU/C/traces/ar4p4/session_trace.jsonl
+7fa6348f33198b712c0366e1a9d3d25def7df52c1c4a69247ea470ef1aa35db8  ./WAQ-LRU/C/traces/ar4p4/turn_plan.jsonl
+09d6f4e298a3fd521449b72e039160cb1a1617cf9b49bf77845f86b14c1bd0de  ./WAQ-LRU/C/traces/ar4p8/manifest.json
+44f64c976e8b046e292cf6441f3cc4f3c0bf1bb2c87f736ac5026ed4a800644d  ./WAQ-LRU/C/traces/ar4p8/session_trace.jsonl
+7fa6348f33198b712c0366e1a9d3d25def7df52c1c4a69247ea470ef1aa35db8  ./WAQ-LRU/C/traces/ar4p8/turn_plan.jsonl
+9a2afb14aebe1ab4d5a30ecd1bab86994b99283dd95a58955241c348f2eadc5a  ./WAQ-LRU/C/traces/ar5p2/manifest.json
+188633ec642b258215c0899152b7a34525558b3b73af5db3fd4a0ae6a0714a99  ./WAQ-LRU/C/traces/ar5p2/session_trace.jsonl
+7fa6348f33198b712c0366e1a9d3d25def7df52c1c4a69247ea470ef1aa35db8  ./WAQ-LRU/C/traces/ar5p2/turn_plan.jsonl
+92951f301bb95378505721e6c24d9e2fd4742eac01840af2fcd4db6f329c6830  ./WAQ-LRU/C/traces/ar5p6/manifest.json
+5c0a01db6918a0a968ceb114df14cfc694dccf33415868d734a344203dbd9118  ./WAQ-LRU/C/traces/ar5p6/session_trace.jsonl
+7fa6348f33198b712c0366e1a9d3d25def7df52c1c4a69247ea470ef1aa35db8  ./WAQ-LRU/C/traces/ar5p6/turn_plan.jsonl
+88774724571b31a3d8fe7602f1c17c1d3d73c1f3574ca75271c1f5aeb75880db  ./WAQ-LRU/C/traces/ar6p0/manifest.json
+69e13f315cb916dc0c41a29bec5c8317942769e60b04ec469d34a86bd531e0fb  ./WAQ-LRU/C/traces/ar6p0/session_trace.jsonl
+7fa6348f33198b712c0366e1a9d3d25def7df52c1c4a69247ea470ef1aa35db8  ./WAQ-LRU/C/traces/ar6p0/turn_plan.jsonl
+950aeb5983ec5f676893952673b5f056927167d6c88a0d84f5ae448c978b10e1  ./WAQ-LRU/C/traces/ar6p4/manifest.json
+e8c6583c08945e4cc055ec2b9552aeef24845baa73648e1b898f197097ec432b  ./WAQ-LRU/C/traces/ar6p4/session_trace.jsonl
+7fa6348f33198b712c0366e1a9d3d25def7df52c1c4a69247ea470ef1aa35db8  ./WAQ-LRU/C/traces/ar6p4/turn_plan.jsonl
+6ba58ef64767749b3efc63d62810edc1d584e16da81729d120b0bc848424e88e  ./WAQ-LRU/C/traces/ar6p8/manifest.json
+a3f009a294d1f8bed5aeaec78f16c537bffb5850dbcf044228d49fbdd534a8f4  ./WAQ-LRU/C/traces/ar6p8/session_trace.jsonl
+7fa6348f33198b712c0366e1a9d3d25def7df52c1c4a69247ea470ef1aa35db8  ./WAQ-LRU/C/traces/ar6p8/turn_plan.jsonl
+530b860d4a43c4d74aed930a9dfeff4d38cc9449c5275decd57c7e95f8bd5542  ./WAQ-LRU/C/traces/ar7p2/manifest.json
+f59f6524f00d56ae6b48b539b7ca88d9b9cdad2293d5a6b239f4a24f66db3ccb  ./WAQ-LRU/C/traces/ar7p2/session_trace.jsonl
+7fa6348f33198b712c0366e1a9d3d25def7df52c1c4a69247ea470ef1aa35db8  ./WAQ-LRU/C/traces/ar7p2/turn_plan.jsonl
+03eefc24e01d44b2a8a559a0ad61b1b71ea9d1d056bb8c7f7da6dc2a12c90f29  ./WAQ-LRU/C/traces/ar7p6/manifest.json
+9ad223c4174ae9774bc26e2885c52278f23f48dd95fe298851cd4079c90ddfaa  ./WAQ-LRU/C/traces/ar7p6/session_trace.jsonl
+7fa6348f33198b712c0366e1a9d3d25def7df52c1c4a69247ea470ef1aa35db8  ./WAQ-LRU/C/traces/ar7p6/turn_plan.jsonl
+7a0bb2706bde740862952eecb58851178214edc6cb6abb050f66854468c75d2f  ./WAQ-LRU/C/traces/ar8p0/manifest.json
+a719c4070cd484c6541dd13569bdabce822577ffd5cb20c31a96b954c874131b  ./WAQ-LRU/C/traces/ar8p0/session_trace.jsonl
+7fa6348f33198b712c0366e1a9d3d25def7df52c1c4a69247ea470ef1aa35db8  ./WAQ-LRU/C/traces/ar8p0/turn_plan.jsonl
+6a37edfc0fa4d5fca53eb8fc8e1e21ebaaf59b4dbe05da73b041fde6d7b8b920  ./WAQ-LRU/C/traces/ar8p4/manifest.json
+da348e17a52894b1461dc5ccf2d4ed7b92cf04afb809c591fc0960fd6521a228  ./WAQ-LRU/C/traces/ar8p4/session_trace.jsonl
+7fa6348f33198b712c0366e1a9d3d25def7df52c1c4a69247ea470ef1aa35db8  ./WAQ-LRU/C/traces/ar8p4/turn_plan.jsonl
+20e8ee60a41ed364cc703e3a1c82a878a1b893bcdf95bb6ba62f7207f3f8df65  ./WAQ-LRU/C/traces/ar8p8/manifest.json
+1437e6a9cbf45cc2fbfc5b38bf073bb72539fb6761b30f1ab41d992a162404f5  ./WAQ-LRU/C/traces/ar8p8/session_trace.jsonl
+7fa6348f33198b712c0366e1a9d3d25def7df52c1c4a69247ea470ef1aa35db8  ./WAQ-LRU/C/traces/ar8p8/turn_plan.jsonl
+e84d3b25f4907cfba2422da0324ae2481d93e9843d3be9884e0f2f02daac823e  ./WAQ-LRU/C/traces/ar9p2/manifest.json
+8fea2a60126e11395ac7974825985ff0e247f958c2bc18333ebcbd262603c6d9  ./WAQ-LRU/C/traces/ar9p2/session_trace.jsonl
+7fa6348f33198b712c0366e1a9d3d25def7df52c1c4a69247ea470ef1aa35db8  ./WAQ-LRU/C/traces/ar9p2/turn_plan.jsonl
+7bffab9d40ae89d3abf97b6d751f1182c1c8f8018dd9e2497de00dd73e59c6b3  ./WAQ-LRU/C/traces/ar9p6/manifest.json
+a1e5bbc3b961142ab90f646b0d1625d542ea1fb856d1d60aea2398f9d685623b  ./WAQ-LRU/C/traces/ar9p6/session_trace.jsonl
+7fa6348f33198b712c0366e1a9d3d25def7df52c1c4a69247ea470ef1aa35db8  ./WAQ-LRU/C/traces/ar9p6/turn_plan.jsonl
+644f9a53045739486bd4c944e1dc9377e44aeca417e63544a7cc61a774a9c84f  ./WAQ-LRU/WAQ-LRU Analysis.ipynb
+80fd8fb0ebc06918df2923d48d9b9041259a73238c753eb79958ae2ee074103d  ./WAQ-LRU/analysis_outputs/A/analysis_summary.json
+9ed0fc25a62e3012f2b4c3ec84c2b77793ab89badba221266a434c0639303343  ./WAQ-LRU/analysis_outputs/A/hit_ratio_vs_arrival_rate.png
+f58dc6735516cdda408a2775a0fac00f8b85b082d6ddb030f9cfa0b0a453d33d  ./WAQ-LRU/analysis_outputs/A/results_table.csv
+582f6948431117a4055941617eae29097241a9f3a740d43d043c5e85141cd2c8  ./WAQ-LRU/analysis_outputs/A/results_table.md
+36c3961606c08c3fe6d2ad8ca13ce06d7937c2ea3aa0cde4c9ba0ff4caf86a25  ./WAQ-LRU/analysis_outputs/A/theory_by_arrival_rate.csv
+ee75aa5710fea3c3bfec6ce3d96468990461550089cc8bed405a34cbaadbda64  ./WAQ-LRU/analysis_outputs/A/ttft_vs_arrival_rate.png
+7a57728b49ef4f47baa97e924432bedf380f85099bccde5d6c8162169f1e82a4  ./WAQ-LRU/analysis_outputs/A/w1_turn_statistics.csv
+09e4de3cbd8de32314eba4330e3d9e5f8d9fb74358c804395ce2da408f805817  ./WAQ-LRU/analysis_outputs/A/w1_workload_distributions.png
+dc128a1172a7928ce69c605f014ee6284428c1028db8ba47f3f31dabf6f137ca  ./WAQ-LRU/analysis_outputs/A/w2_turn_statistics.csv
+5df95cf5c3987d8ce864b284759a9b69d6caad2749ce6c9379052204a0cf30b4  ./WAQ-LRU/analysis_outputs/A/w2_workload_distributions.png
+e28634cf490e3c47fae4037de636fb802cc6102e6623925e11d1ad1d7b8175c9  ./WAQ-LRU/analysis_outputs/A/workflow_statistics.csv
+f75d0a41c7af50fcb7d59d7f05353d1606350795c9b26ada23b32d0389ea5a09  ./WAQ-LRU/analysis_outputs/B/analysis_summary.json
+00c34255c91b6721dd1947cc1154f2bec0222e8ee7314882af68819c9516f53f  ./WAQ-LRU/analysis_outputs/B/hit_ratio_vs_arrival_rate.png
+2782a22b2092c44d9cc495323585a9a391cf45684cb54cf3cb65786c2f8fdfef  ./WAQ-LRU/analysis_outputs/B/results_table.csv
+3492c70f353b1019ca52f94825e833985ab4d5fd9e2447f06f37730ad74cd24e  ./WAQ-LRU/analysis_outputs/B/results_table.md
+715e841e34a3bbe4b3adc171d22038f8b045306d246d37e3c82d1d699e627454  ./WAQ-LRU/analysis_outputs/B/theory_by_arrival_rate.csv
+38c858a073d0b7fa34687c4ba3a7dcce23f916b9918796b473b14aefa81ae62d  ./WAQ-LRU/analysis_outputs/B/ttft_vs_arrival_rate.png
+dd10207917759ba718247371a3a57574c7eb77dacb20ff63a23349b5eee07f88  ./WAQ-LRU/analysis_outputs/B/w1_turn_statistics.csv
+e45c0dc458939d2c1628dd0f19cfd5f96f414e7e32776ff470ae84ec04121879  ./WAQ-LRU/analysis_outputs/B/w1_workload_distributions.png
+8ca19a492d74a3f0882e46581bbbf257043ec25cd15a95fd6fa66e2adb3d092f  ./WAQ-LRU/analysis_outputs/B/w2_turn_statistics.csv
+59624cd4d46bd3e087902ddcee82ceb24a08a147d69cf3c5a5dd8b1ddb7f5383  ./WAQ-LRU/analysis_outputs/B/w2_workload_distributions.png
+0d4ed5ce3090189e29752dec2084fd121846e90d77f4dc2cb16a9225abc13b11  ./WAQ-LRU/analysis_outputs/B/workflow_statistics.csv
+b4591a1b5edc1033d4967494dc9b8cca62782895488e90c47ce223e30f90673a  ./WAQ-LRU/analysis_outputs/C/analysis_summary.json
+aa7db5ba6d0c6b282e7d76eb82eb34cf63eeb475346144310cda447373174abb  ./WAQ-LRU/analysis_outputs/C/hit_ratio_vs_arrival_rate.png
+7f5a08a86865993ca36a5c4d0b39fc149728eba3a4274bfa5651883088044014  ./WAQ-LRU/analysis_outputs/C/results_table.csv
+6b2fc6383b32aabec9b8ace16cf4147e0745759b08e7fe665bdec9e4d27061fc  ./WAQ-LRU/analysis_outputs/C/results_table.md
+6146d1fa316b08595c347452b4500db68de6a27de1f6005f64b59707e7d8c61d  ./WAQ-LRU/analysis_outputs/C/theory_by_arrival_rate.csv
+1f9809a5f1d5b8ed56a9c5301f473a75f64bfccb42c9c50e5caed7f03c2a4620  ./WAQ-LRU/analysis_outputs/C/ttft_vs_arrival_rate.png
+7466304aa528f2aebbb45e1006397ba4fcae216f315e4cd23301f376469b8e13  ./WAQ-LRU/analysis_outputs/C/w1_turn_statistics.csv
+699889f9b9f6bd7503f811e15d77a847c932b049203bee844e050548a041e35e  ./WAQ-LRU/analysis_outputs/C/w1_workload_distributions.png
+8bf747934a4ecc9bb02ddb42a10ceac7ef137ef6f2bcd8ce867b641b1f95003d  ./WAQ-LRU/analysis_outputs/C/w2_turn_statistics.csv
+d065710ff0cd72cd776212c3d0206583badd477438c931c38473fbeed4a5dd80  ./WAQ-LRU/analysis_outputs/C/w2_workload_distributions.png
+ca468516847d28720dd3489795313eee0fb90521692a11c7162f476e216c510f  ./WAQ-LRU/analysis_outputs/C/workflow_statistics.csv
+0c2c7ac2be3dea36f734ffca396506ff6d85d2240f9344061c1888fb2ef4cbd0  ./WAQ-LRU/code/README.md
+fd9e2d30af740555427f4fde15e76a0f0a3be32f3314b3a896071264bd3bcf90  ./WAQ-LRU/code/analysis/README.md
+99e59437b25bb11b6cc0c412cac4998fd97fce68645a24783020e911403627a6  ./WAQ-LRU/code/analysis/analyze_A.py
+64d7ee3d16c82c35d897a3523596da70ff97f7a0e42312f5edaa1ba15c0a4f8a  ./WAQ-LRU/code/analysis/analyze_B.py
+22dc230834d3b09df46d19d533176503b14f9627a697ef390134d247493ac0c9  ./WAQ-LRU/code/analysis/analyze_C.py
+3dc5ff4001f86294ccdf0a97d1f16345b4e0fea4bc283fe4728d33bbcb0186af  ./WAQ-LRU/code/analysis/waq_analysis_common.py
+c0b2f6f128c5deb83ba8a9bd0f81bf20f271ad3047da29980496c94ccf2ebfc9  ./WAQ-LRU/code/dataset/rebuild_workload.py
+f84bd9e4fd26f4ed3ab4c0e710d9d4a392fce34318a3f1a68a131f09c2d80bfc  ./WAQ-LRU/code/runtime/audit.py
+083994e9530e308f44332b5924d1ef6abbe82ffd1804d351be23111c570bf176  ./WAQ-LRU/code/runtime/external_npu_guard.py
+38140adc3bdb6ddbaabf6a6b304443ea91ea503b5ce948d6da5a13de4b310aaa  ./WAQ-LRU/code/runtime/monitor.py
+3a61389e1082f4e9c446055c25be0980208e1c358efe2d0daeb23d31085f0795  ./WAQ-LRU/code/runtime/prepare_mixed_trace.py
+6a49157340426742458e83f6d4e220c6c6b66754b7c0d08398e340c39297579f  ./WAQ-LRU/code/runtime/proxy.py
+ac822801ff1fbc9b474445a348c7e625c51b8b2ed748533feebd3db2d7fcf26f  ./WAQ-LRU/code/runtime/run_multiturn_causal_benchmark.py
+7725794d8c05601c213d0a6e0aac68cf8b10d99213444d10b41faaac0bca7ca0  ./WAQ-LRU/code/runtime/run_one.sh
+74f30eb8f8201bcc87eed2a70cac0e5dd89a196842ffafc414c7551fca46c599  ./WAQ-LRU/code/runtime/runtime_probe.py
+115a032412d0dd04dd2000f649f1a8fded44b0f4866f66620166eccd55d6454e  ./WAQ-LRU/code/runtime/sitecustomize.py
+2ea9fadc3d781cda0a4ab26c69dc7127a24a2cb26072571342c0a78d04304b7d  ./WAQ-LRU/code/runtime/source_model.sha256
+6ca9dc7092b95b94e487ee26eb993cb992b374464617640495f1061e1e085e45  ./WAQ-LRU/code/runtime/start_services.sh
+30287e8cde91a0171a1935412323080204e85bd0761b20e9b618618a8e2157f7  ./WAQ-LRU/code/runtime/stop_services.sh
+6d93c4810c2e4006c489c36af3822d5d5af4d5fdd0826c2aae05530c0035e19d  ./WAQ-LRU/code/runtime/test_audit.py
+3a5737f05aa4036b0e0140d0a2f199c4ba5079eb887ef72f9f1dd6bff5bf6d08  ./WAQ-LRU/code/runtime/test_waq_runtime_patch.py
+2294cdef3d4824d724538c45eefa736b0873a0c1c77e57aed876e70c1afc0bf4  ./WAQ-LRU/code/runtime/waq_runtime_patch.py
+9417d65ae82bfc785272688aa727ffde8fbd6027fdec7608f677831314ce604c  ./WAQ-LRU/notebook_outputs/A_log_mean_ttft.png
+a10d4225ece25c06ce7e2d8b2aca49852bc73ab8c6d7032a44a715984224ba30  ./WAQ-LRU/notebook_outputs/A_mean_ttft.png
+2e14a1ea6bbb1f6b3fa8b3f2da7860626e3040f531764f06b133a7b76999ab4b  ./WAQ-LRU/notebook_outputs/A_measured_hit_ratios.png
+b3ffd0aa750148bf7dd73e7ce97744067c7e7ba19b12ab53caa4f4166301849a  ./WAQ-LRU/notebook_outputs/A_new_kv_block_histograms.png
+df24a35e6002a581ab7c8657f4284e7214c04cf3632bcbb9f30fbc76b90dfbe2  ./WAQ-LRU/notebook_outputs/A_ttft_improvement_rate.png
+f2a9defdf965f5277e116be87c18bd2510a907438a7c91adc4b4e27a283713d0  ./WAQ-LRU/notebook_outputs/A_turn_count_distributions.png
+b6fbbd88866d3a87b88950977f891bf8927a4820878c05faddf351395cff4cd6  ./WAQ-LRU/notebook_outputs/B_log_mean_ttft.png
+52f0f0ec1c7ef711f703e8b6ad5a38a304a520149177248345eb6ba975bc40ed  ./WAQ-LRU/notebook_outputs/B_mean_ttft.png
+86fdb88ec3f75386266d3f73de222394e505c977a67316734b89ff4766955983  ./WAQ-LRU/notebook_outputs/B_measured_hit_ratios.png
+09ad3e4d43ac3391d96eac9ee17bbebad2356a27504884ff1488dc1b9833a1f0  ./WAQ-LRU/notebook_outputs/B_new_kv_block_histograms.png
+de85737361d75dce39d113f1d70fdffdd38f835a2880b0e193332d5e6f3a72f8  ./WAQ-LRU/notebook_outputs/B_ttft_improvement_rate.png
+3c93ad74f0024c86cf9f1b0b2f2e63e3e9ced01e7e27bcea3175982d1cd25b8d  ./WAQ-LRU/notebook_outputs/B_turn_count_distributions.png
+51e13396679947ee456736127687200677a491e0909c3f01fa84e97752618f2c  ./WAQ-LRU/notebook_outputs/C_log_mean_ttft.png
+0ae26c3d0bfb40ba708b0f1532ed4e4923f193deacd5879e5bd946b6b45271e2  ./WAQ-LRU/notebook_outputs/C_mean_ttft.png
+9824635be0edcc38c4c3dd8132291915d01f242554fb06df16ee411cf3f4d997  ./WAQ-LRU/notebook_outputs/C_measured_hit_ratios.png
+a2cf31469fdb0654a99a4fb70e1d6175718d869c7dfe01320a403f987a3a06be  ./WAQ-LRU/notebook_outputs/C_new_kv_block_histograms.png
+05ddea99a55ea77efefaaf7e7e54263d4dcdd4c36853c4dac18a46b1e2771b1e  ./WAQ-LRU/notebook_outputs/C_ttft_improvement_rate.png
+d3fb42b8f798b9901ea495c361176596b4f2994019123bb5c9b0d9e0c0239bb9  ./WAQ-LRU/notebook_outputs/C_turn_count_distributions.png
+6f532c1c8251d663ff6b0b5cbf739b216f8a8f31585fb9c15a005a7738ec39fe  ./WAQ-LRU/numeric/01_sharegpt_creative_legal_numeric_measurements.jsonl
+dfac8555bed8c4cb917c8d47a724a4324d8d877f64db2a26caec61baf2e12515  ./WAQ-LRU/numeric/02_wildchat_code_legal_numeric_measurements.jsonl
+abcaa9623cbd0253733f5d37295ce06616d4d80285e1933f58c5f9847bc4518c  ./WAQ-LRU/numeric/03_wildchat_legal_math_numeric_measurements.jsonl
+80a22ee8f684e9001434a874a2c11cb6fdd399da1c3dbd7c3c6843a852f38e60  ./analysis-requirements.txt

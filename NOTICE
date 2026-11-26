@@ -1,0 +1,14 @@
+MCM and WAQ-LRU Reproduction Artifact
+Copyright 2026 The artifact contributors
+
+Original software in this artifact is licensed under Apache License 2.0.
+Derived numeric data and experimental results are licensed under CC BY 4.0.
+
+Some source files are adapted from or patch the vLLM project. Those files
+retain their SPDX identifiers, copyright notices, attribution comments, and
+upstream licensing terms. No license in this repository overrides a license
+or notice carried by a third-party file.
+
+Public datasets, Qwen model weights, vLLM, vLLM-Ascend, Mooncake, Ascend
+drivers/CANN, and serving container images are not redistributed here.
+

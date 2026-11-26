@@ -1,0 +1,22 @@
+{
+  "definition": {
+    "population": "measurement conversations only",
+    "R_i_j": "physical_prompt_blocks at turn j",
+    "A_R_i": "sum_j R_i_j",
+    "A_H_hash_i": "sum over non-final turns of max(R_i_j - 1, 0)",
+    "B_i": "R_i_M_i + M_i - 1 = A_R_i - A_H_hash_i"
+  },
+  "measurement": {
+    "conversations": 5000,
+    "hat_E_B": 12.8606,
+    "hat_E_M": 4.4694,
+    "hat_A_R": 26.9746,
+    "hat_A_H_hash": 14.114,
+    "raw_sums": {
+      "B": 64303,
+      "M": 22347,
+      "A_R": 134873,
+      "A_H_hash": 70570
+    }
+  }
+}

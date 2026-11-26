@@ -1,0 +1,16 @@
+{
+  "group": "C",
+  "capacity_blocks": 4607,
+  "block_size_tokens": 128,
+  "arrival_rate_total_symbol": "r",
+  "workflows": [
+    {"workflow_id": "w1", "source": "wildchat", "category": "legal_business_finance", "measurement_samples": 2000, "warmup_samples": 400, "lambda": "0.4*r", "mit_seconds": "320/r", "aR": 19.435, "aH": 11.166, "beta": 8.269, "b_final": 6.654},
+    {"workflow_id": "w2", "source": "wildchat", "category": "math_science", "measurement_samples": 3000, "warmup_samples": 600, "lambda": "0.6*r", "mit_seconds": "1280/r", "aR": 21.262333333333334, "aH": 11.606666666666667, "beta": 9.655666666666667, "b_final": 7.793333333333333}
+  ],
+  "optimal_quota_blocks": [3575, 1032],
+  "alpha": 0.7759930540481875,
+  "stationary_pooled_hit_ratio": 0.177347868888808,
+  "stationary_optimal_hit_ratio": 0.21407205427568626,
+  "stationary_relative_gain_percent": 20.707429763310703,
+  "integer_exhaustive_check_passed": true
+}

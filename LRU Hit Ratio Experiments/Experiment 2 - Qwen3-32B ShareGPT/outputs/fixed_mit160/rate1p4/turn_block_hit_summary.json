@@ -1,0 +1,29 @@
+{
+  "definition": {
+    "denominator": "sum ceil(prompt_tokens / 128) over successful measurement turns actually sent",
+    "numerator": "sum Prefiller-local HBM hit blocks reported by Scheduler",
+    "partial_no_hash_tail": "counts as one physical denominator block and cannot contribute an HBM hit",
+    "decoder_cache": "excluded"
+  },
+  "measurement_session_order": [
+    1000,
+    5999
+  ],
+  "successful_measurement_turns": 19909,
+  "merged_turns": 19909,
+  "total_physical_blocks": 112266,
+  "total_hbm_hit_blocks": 34183,
+  "prefiller_hbm_block_hit_ratio": 0.30448221188961927,
+  "diagnostic_total_cpu_hit_blocks": 0,
+  "diagnostic_cpu_block_ratio_over_physical": 0.0,
+  "partial_no_hash_tail_turns": 19794,
+  "missing_trace_count": 0,
+  "missing_trace_ids": [],
+  "duplicate_trace_request_count": 0,
+  "duplicate_trace_ids": [],
+  "trace_events_by_request_multiplicity": {
+    "1": 24583
+  },
+  "validation_error_count": 0,
+  "validation_errors": []
+}

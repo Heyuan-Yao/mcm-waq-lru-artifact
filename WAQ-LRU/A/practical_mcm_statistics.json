@@ -1,0 +1,16 @@
+{
+  "group": "A",
+  "capacity_blocks": 4607,
+  "block_size_tokens": 128,
+  "arrival_rate_total_symbol": "r",
+  "workflows": [
+    {"workflow_id": "w1", "source": "sharegpt", "category": "creative_roleplay", "measurement_samples": 2000, "warmup_samples": 400, "lambda": "0.4*r", "mit_seconds": "210/r", "aR": 26.8065, "aH": 14.6775, "beta": 12.129, "b_final": 8.7835},
+    {"workflow_id": "w2", "source": "sharegpt", "category": "legal_business_finance", "measurement_samples": 3000, "warmup_samples": 600, "lambda": "0.6*r", "mit_seconds": "1050/r", "aR": 22.988, "aH": 11.614, "beta": 11.374, "b_final": 8.547}
+  ],
+  "optimal_quota_blocks": [3585, 1022],
+  "alpha": 0.778163663989581,
+  "stationary_pooled_hit_ratio": 0.20452134682318873,
+  "stationary_optimal_hit_ratio": 0.23781834248141623,
+  "stationary_relative_gain_percent": 16.28045002413032,
+  "integer_exhaustive_check_passed": true
+}

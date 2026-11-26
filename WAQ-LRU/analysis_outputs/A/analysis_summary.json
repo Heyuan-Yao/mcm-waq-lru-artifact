@@ -1,0 +1,73 @@
+{
+  "group": "A",
+  "scenario": "01_sharegpt_creative_legal",
+  "capacity_blocks": 4607,
+  "block_size_tokens": 128,
+  "workflows": [
+    {
+      "workflow_id": "w1",
+      "label": "ShareGPT Creative Roleplay",
+      "source": "sharegpt",
+      "category": "creative_roleplay",
+      "measurement_conversations": 2000,
+      "single_turn_fraction": 0.2085,
+      "mean_turns": 4.2835,
+      "max_turns": 32,
+      "lambda_fraction": 0.4,
+      "mit_product_seconds": 210.0,
+      "aR": 26.8065,
+      "aH_hash": 14.6775,
+      "beta_aR_minus_aH": 12.129,
+      "b_final": 8.7835,
+      "aH_over_aR": 0.5475351127525041,
+      "optimal_quota_blocks": 3585,
+      "optimal_alpha": 0.778163663989581
+    },
+    {
+      "workflow_id": "w2",
+      "label": "ShareGPT Legal Business Finance",
+      "source": "sharegpt",
+      "category": "legal_business_finance",
+      "measurement_conversations": 3000,
+      "single_turn_fraction": 0.22166666666666668,
+      "mean_turns": 3.7756666666666665,
+      "max_turns": 26,
+      "lambda_fraction": 0.6,
+      "mit_product_seconds": 1050.0,
+      "aR": 22.988,
+      "aH_hash": 11.614,
+      "beta_aR_minus_aH": 11.374,
+      "b_final": 8.547,
+      "aH_over_aR": 0.5052201148425266,
+      "optimal_quota_blocks": 1022,
+      "optimal_alpha": 0.22183633601041894
+    }
+  ],
+  "optimal_integer_quota_blocks": [
+    3585,
+    1022
+  ],
+  "optimal_alpha_w1": 0.778163663989581,
+  "estimated_lru_hit_ratio": 0.20452134682318873,
+  "estimated_optimal_waq_hit_ratio": 0.23781834248141623,
+  "estimated_relative_gain_percent": 16.28045002413032,
+  "paired_arrival_rates": [
+    2.4,
+    2.8,
+    3.2,
+    3.6,
+    4.0,
+    4.4,
+    4.8,
+    5.2,
+    5.6,
+    6.0,
+    6.4
+  ],
+  "audits": {
+    "numeric_statistics_match_archive": true,
+    "integer_optimum_matches_archive": true,
+    "scaled_hit_ratios_invariant_across_arrival_rates": true,
+    "uses_beta_equal_aR_minus_aH_not_final_footprint": true
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "source_dataset_url": "https://huggingface.co/datasets/allenai/WildChat-4.8M",
+  "conversation_text_in_public_package": false,
+  "source_record_count": 6000,
+  "source_records_sha256": "8203cbcb8e01809d0177db6a62354f22de2404a020149271a00cdf03a942ba71",
+  "reconstructed_output_filename": "wildchat_english_multiturn_6000_seed42_native40960.jsonl",
+  "expected_reconstructed_output_bytes": 76217397,
+  "expected_reconstructed_output_sha256": "b0414aa276750dfc62a62a72f7a229882f6aac4b01dc6b6ff4d5a1b29d1228a1",
+  "verification": "Reconstruction succeeds only when every canonical conversation hash matches; verify the final file against expected_reconstructed_output_sha256."
+}

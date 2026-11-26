@@ -1,0 +1,14 @@
+{
+  "matching_method": "chronological arrival matching by exact prompt-token count",
+  "successful_requests": 25841,
+  "trace_events": 25841,
+  "matched_events": 25841,
+  "unmatched_requests": 0,
+  "measurement_turns": 21374,
+  "total_physical_blocks": 362974,
+  "expected_physical_blocks_from_requests": 362974,
+  "physical_block_validation_passed": true,
+  "total_hbm_hit_blocks": 224164,
+  "prefiller_hbm_block_hit_ratio": 0.6175759145283133,
+  "diagnostic_total_cpu_hit_blocks": 1132
+}

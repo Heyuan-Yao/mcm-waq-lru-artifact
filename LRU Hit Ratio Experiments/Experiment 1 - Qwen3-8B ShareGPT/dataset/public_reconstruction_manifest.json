@@ -1,0 +1,10 @@
+{
+  "source_dataset_url": "https://huggingface.co/datasets/anon8231489123/ShareGPT_Vicuna_unfiltered",
+  "conversation_text_in_public_package": false,
+  "source_record_count": 6000,
+  "source_records_sha256": "b90ecd2a43770a551636cf5610e3c65517694d43a6a959784f8c0b17b7eb5a9a",
+  "reconstructed_output_filename": "workload_1000w_5000m.jsonl",
+  "expected_reconstructed_output_bytes": 43764630,
+  "expected_reconstructed_output_sha256": "d95194c1fbe5ec0c0f0805a1a3176e60b1095a3cfb78bdeef743608442231425",
+  "verification": "Reconstruction succeeds only when every canonical conversation hash matches; verify the final file against expected_reconstructed_output_sha256."
+}

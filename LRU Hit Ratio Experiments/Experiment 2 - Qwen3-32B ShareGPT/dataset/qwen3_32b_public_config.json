@@ -1,0 +1,6 @@
+{
+  "model_type": "qwen3",
+  "num_hidden_layers": 64,
+  "num_key_value_heads": 8,
+  "head_dim": 128
+}

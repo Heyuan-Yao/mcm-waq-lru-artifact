@@ -1,0 +1,161 @@
+{
+  "products": [
+    320,
+    1280
+  ],
+  "quota": [
+    3575,
+    1032
+  ],
+  "alpha": 0.7759930540481875,
+  "pooled_hr": 0.177347868888808,
+  "optimal_hr": 0.21407205427568626,
+  "relative_gain_percent": 20.707429763310703,
+  "gain_percentage_points": 3.672418538687827,
+  "normalized_pooled_T": 248.53870149904424,
+  "normalized_optimal_T": [
+    697.5828515732162,
+    82.308342656517
+  ],
+  "exhaustive_integer_optimum_verified": true,
+  "scenario": "03_wildchat_legal_math",
+  "arrival_rate_at_total_4": [
+    1.6,
+    2.4
+  ],
+  "MIT_at_total_4": [
+    80.0,
+    320.0
+  ],
+  "seed_checks": [
+    {
+      "arrival_seed": 20260911,
+      "gap_seed": 20260812,
+      "result": {
+        "pooled": {
+          "measurement_cohort": {
+            "hit_blocks": 10554,
+            "requested_blocks": 46760,
+            "turns": 9155,
+            "hr": 0.22570573139435415,
+            "full_measurement_block_coverage": 0.45549743319987923
+          },
+          "whole_window": {
+            "hit_blocks": 14176,
+            "requested_blocks": 55610,
+            "turns": 10126,
+            "hr": 0.2549181801834203,
+            "full_measurement_block_coverage": null
+          }
+        },
+        "partition": {
+          "measurement_cohort": {
+            "hit_blocks": 11892,
+            "requested_blocks": 46760,
+            "turns": 9155,
+            "hr": 0.2543199315654405,
+            "full_measurement_block_coverage": 0.45549743319987923
+          },
+          "whole_window": {
+            "hit_blocks": 15534,
+            "requested_blocks": 55610,
+            "turns": 10126,
+            "hr": 0.2793382485164539,
+            "full_measurement_block_coverage": null
+          }
+        },
+        "relative_gain_percent": {
+          "measurement_cohort": 12.677657760090955,
+          "whole_window": 9.579571106094797
+        },
+        "normalized_window_seconds": 4893.828212451837
+      }
+    },
+    {
+      "arrival_seed": 20260912,
+      "gap_seed": 20260813,
+      "result": {
+        "pooled": {
+          "measurement_cohort": {
+            "hit_blocks": 11479,
+            "requested_blocks": 47922,
+            "turns": 9255,
+            "hr": 0.2395350778348149,
+            "full_measurement_block_coverage": 0.46681668079137323
+          },
+          "whole_window": {
+            "hit_blocks": 15341,
+            "requested_blocks": 57331,
+            "turns": 10246,
+            "hr": 0.26758647154244647,
+            "full_measurement_block_coverage": null
+          }
+        },
+        "partition": {
+          "measurement_cohort": {
+            "hit_blocks": 12382,
+            "requested_blocks": 47922,
+            "turns": 9255,
+            "hr": 0.25837819790492883,
+            "full_measurement_block_coverage": 0.46681668079137323
+          },
+          "whole_window": {
+            "hit_blocks": 16253,
+            "requested_blocks": 57331,
+            "turns": 10246,
+            "hr": 0.2834940956899409,
+            "full_measurement_block_coverage": null
+          }
+        },
+        "relative_gain_percent": {
+          "measurement_cohort": 7.866538897116482,
+          "whole_window": 5.94485366012647
+        },
+        "normalized_window_seconds": 4977.956965380645
+      }
+    },
+    {
+      "arrival_seed": 20260913,
+      "gap_seed": 20260814,
+      "result": {
+        "pooled": {
+          "measurement_cohort": {
+            "hit_blocks": 11353,
+            "requested_blocks": 47169,
+            "turns": 9176,
+            "hr": 0.24068773982912506,
+            "full_measurement_block_coverage": 0.4594815745638388
+          },
+          "whole_window": {
+            "hit_blocks": 15071,
+            "requested_blocks": 56139,
+            "turns": 10153,
+            "hr": 0.26845864728620034,
+            "full_measurement_block_coverage": null
+          }
+        },
+        "partition": {
+          "measurement_cohort": {
+            "hit_blocks": 11922,
+            "requested_blocks": 47169,
+            "turns": 9176,
+            "hr": 0.2527507473128538,
+            "full_measurement_block_coverage": 0.4594815745638388
+          },
+          "whole_window": {
+            "hit_blocks": 15707,
+            "requested_blocks": 56139,
+            "turns": 10153,
+            "hr": 0.2797876698908067,
+            "full_measurement_block_coverage": null
+          }
+        },
+        "relative_gain_percent": {
+          "measurement_cohort": 5.01189113009779,
+          "whole_window": 4.220025213987122
+        },
+        "normalized_window_seconds": 5053.364284212033
+      }
+    }
+  ]
+}

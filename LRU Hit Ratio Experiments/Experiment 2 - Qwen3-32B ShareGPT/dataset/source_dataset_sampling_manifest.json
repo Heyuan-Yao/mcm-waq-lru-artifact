@@ -1,0 +1,13 @@
+{
+  "created_at_unix": 1784600443,
+  "source_url": "https://huggingface.co/datasets/anon8231489123/ShareGPT_Vicuna_unfiltered/resolve/main/ShareGPT_V3_unfiltered_cleaned_split.json",
+  "output_path": "data/sharegpt_multiturn_9000_seed42.jsonl",
+  "selection": "uniform_reservoir_sample_of_unique_eligible_conversations",
+  "seed": 42,
+  "num_samples": 9000,
+  "min_complete_user_assistant_turns": 2,
+  "scanned_source_records": 94145,
+  "eligible_unique_conversations": 57443,
+  "duplicate_eligible_conversations_skipped": 11719,
+  "turn_definition": "one complete user message followed by one assistant message"
+}

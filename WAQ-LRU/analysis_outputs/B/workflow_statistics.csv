@@ -1,0 +1,3 @@
+workflow_id,label,source,category,measurement_conversations,single_turn_fraction,mean_turns,max_turns,lambda_fraction,mit_product_seconds,aR,aH_hash,beta_aR_minus_aH,b_final,aH_over_aR,optimal_quota_blocks,optimal_alpha
+w1,WildChat Code Data,wildchat,code_data,3000,0.468,2.874,27,0.6,1200.0,23.06,13.077,9.983,8.073666666666666,0.5670858629661752,1097,0.23811591057087042
+w2,WildChat Legal Business Finance,wildchat,legal_business_finance,2000,0.5935,2.644,43,0.4,300.0,20.4945,12.12,8.3745,6.699,0.5913781746322184,3510,0.7618840894291296

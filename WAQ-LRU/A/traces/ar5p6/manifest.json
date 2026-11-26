@@ -1,0 +1,16 @@
+{
+  "seed": 20260911,
+  "rate_scale": 2.8,
+  "mit_seconds": {
+    "w1": 37.5,
+    "w2": 187.5
+  },
+  "session_arrival_process": "independent Poisson stream per workflow, then superposed",
+  "interturn_process": "workflow-specific target exponential",
+  "phase_counts": {
+    "warmup": 1000,
+    "measurement": 5000
+  },
+  "sessions": 6000,
+  "turns": 23823
+}

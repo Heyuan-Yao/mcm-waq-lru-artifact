@@ -1,0 +1,81 @@
+{
+  "group": "B",
+  "scenario": "02_wildchat_code_legal",
+  "capacity_blocks": 4607,
+  "block_size_tokens": 128,
+  "workflows": [
+    {
+      "workflow_id": "w1",
+      "label": "WildChat Code Data",
+      "source": "wildchat",
+      "category": "code_data",
+      "measurement_conversations": 3000,
+      "single_turn_fraction": 0.468,
+      "mean_turns": 2.874,
+      "max_turns": 27,
+      "lambda_fraction": 0.6,
+      "mit_product_seconds": 1200.0,
+      "aR": 23.06,
+      "aH_hash": 13.077,
+      "beta_aR_minus_aH": 9.983,
+      "b_final": 8.073666666666666,
+      "aH_over_aR": 0.5670858629661752,
+      "optimal_quota_blocks": 1097,
+      "optimal_alpha": 0.23811591057087042
+    },
+    {
+      "workflow_id": "w2",
+      "label": "WildChat Legal Business Finance",
+      "source": "wildchat",
+      "category": "legal_business_finance",
+      "measurement_conversations": 2000,
+      "single_turn_fraction": 0.5935,
+      "mean_turns": 2.644,
+      "max_turns": 43,
+      "lambda_fraction": 0.4,
+      "mit_product_seconds": 300.0,
+      "aR": 20.4945,
+      "aH_hash": 12.12,
+      "beta_aR_minus_aH": 8.3745,
+      "b_final": 6.699,
+      "aH_over_aR": 0.5913781746322184,
+      "optimal_quota_blocks": 3510,
+      "optimal_alpha": 0.7618840894291296
+    }
+  ],
+  "optimal_integer_quota_blocks": [
+    1097,
+    3510
+  ],
+  "optimal_alpha_w1": 0.23811591057087042,
+  "estimated_lru_hit_ratio": 0.18114794418388236,
+  "estimated_optimal_waq_hit_ratio": 0.21895510404216262,
+  "estimated_relative_gain_percent": 20.87087437211124,
+  "paired_arrival_rates": [
+    2.4,
+    2.8,
+    3.2,
+    3.6,
+    4.0,
+    4.4,
+    4.8,
+    5.2,
+    5.6,
+    6.0,
+    6.4,
+    6.8,
+    7.2,
+    7.6,
+    8.0,
+    8.4,
+    8.8,
+    9.2,
+    9.6
+  ],
+  "audits": {
+    "numeric_statistics_match_archive": true,
+    "integer_optimum_matches_archive": true,
+    "scaled_hit_ratios_invariant_across_arrival_rates": true,
+    "uses_beta_equal_aR_minus_aH_not_final_footprint": true
+  }
+}

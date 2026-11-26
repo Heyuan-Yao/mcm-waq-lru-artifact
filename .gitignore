@@ -1,0 +1,12 @@
+.DS_Store
+.Rhistory
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# The full request-level WAQ-LRU results are distributed as GitHub Release
+# assets rather than stored in Git history.
+WAQ-LRU/A/results/
+WAQ-LRU/B/results/
+WAQ-LRU/C/results/
+

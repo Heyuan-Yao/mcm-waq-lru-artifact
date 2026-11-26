@@ -1,0 +1,46 @@
+{
+  "selection_semantics": "first 1000 warmup and first 5000 measurement sessions in the fixed rate-1.5 session trace, exactly matching runner limits",
+  "warmup_sessions": 1000,
+  "measurement_sessions": 5000,
+  "unique_conversations": 6000,
+  "warmup_turns": 4690,
+  "measurement_turns": 22347,
+  "source_files": {
+    "workload": "sharegpt_public_source/data/sharegpt_multiturn_9000_seed42.jsonl",
+    "session_trace": "sharegpt_public_source/traces/sharegpt_multiturn_9000_seed42/session_arrivals_rate1p5.jsonl",
+    "turn_plan": "sharegpt_public_source/traces/sharegpt_multiturn_9000_seed42/turn_plan_think10.jsonl",
+    "turn_block_records": "sharegpt-workload/dataset_analysis/turn_level_token_block_records.jsonl"
+  },
+  "files": {
+    "warmup_workload": {
+      "path": "sharegpt-workload/records/warmup_conversations_1000.jsonl",
+      "sha256": "9bcb0b88fd87102ec9b11eb1df31cc9f38f7fa7a7f83e54efbdb0d03a44f2760",
+      "bytes": 7511826
+    },
+    "measurement_workload": {
+      "path": "sharegpt-workload/records/measurement_conversations_5000.jsonl",
+      "sha256": "9b2a3f29f9773d09749d15d2f6f9d16d82b3c297624e9441a9b13a9bc53adae1",
+      "bytes": 36252804
+    },
+    "combined_workload": {
+      "path": "sharegpt-workload/records/workload_1000w_5000m.jsonl",
+      "sha256": "d95194c1fbe5ec0c0f0805a1a3176e60b1095a3cfb78bdeef743608442231425",
+      "bytes": 43764630
+    },
+    "session_trace": {
+      "path": "sharegpt-workload/records/session_trace_rate1p5_1000w_5000m.jsonl",
+      "sha256": "5c5297cda474e620aef6e1ef97a9d2e176bcff9aa19261270182e8c77fdc8a72",
+      "bytes": 1801268
+    },
+    "turn_plan": {
+      "path": "sharegpt-workload/records/turn_structure_1000w_5000m.jsonl",
+      "sha256": "563b0306889396ff134c7747168802791ce3a0d3718855b734e7d30b592da08b",
+      "bytes": 4672426
+    },
+    "turn_block_records": {
+      "path": "sharegpt-workload/records/turn_token_block_records_1000w_5000m.jsonl",
+      "sha256": "4e12a9b1c222c08897354c737bc8948c91305b013e90d2371da20d6408c210f3",
+      "bytes": 16373488
+    }
+  }
+}
